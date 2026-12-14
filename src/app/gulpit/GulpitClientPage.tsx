@@ -24,6 +24,7 @@ interface FlavourItem {
   id: string;
   name: string;
   tag: string;
+  packSize: string;
   category: "savoury" | "fruit";
   desc: string;
   image: string;
@@ -37,13 +38,14 @@ export default function GulpitPage() {
   const [selectedFlavour, setSelectedFlavour] = useState<FlavourItem | null>(null);
   const [isVideoModalOpen, setIsVideoModalOpen] = useState(false);
 
-  // All 10 Official Gulpit Flavours matching template exactly
+  // Format 01: All 10 Official 310g Gulpit Squeeze Bottles
   const flavours: FlavourItem[] = [
-    // Row 1: Savoury Collection
+    // Row 1: Savoury Collection (310 g)
     {
       id: "coconut-chilli",
       name: "Coconut Chilli Chutney",
       tag: "INDIAN-INSPIRED",
+      packSize: "310 g",
       category: "savoury",
       desc: "A refreshing blend of grated coconut, green chilli and curry leaf.",
       image: "/brands/gulpit/coconut_chilli_chutney.png",
@@ -55,6 +57,7 @@ export default function GulpitPage() {
       id: "smoky-tomato",
       name: "Smoky Tomato Relish",
       tag: "WESTERN-INSPIRED",
+      packSize: "310 g",
       category: "savoury",
       desc: "Rich tomatoes, shallots and a hint of smoked paprika.",
       image: "/brands/gulpit/smoky_tomato_relish.png",
@@ -66,6 +69,7 @@ export default function GulpitPage() {
       id: "miso-garlic",
       name: "Miso Ginger Garlic",
       tag: "JAPANESE-INSPIRED",
+      packSize: "310 g",
       category: "savoury",
       desc: "A bold umami blend with ginger, garlic and miso.",
       image: "/brands/gulpit/miso_ginger_garlic.png",
@@ -77,6 +81,7 @@ export default function GulpitPage() {
       id: "mint-thulasi",
       name: "Mint & Thulasi Chutney",
       tag: "INDIAN HERBS",
+      packSize: "310 g",
       category: "savoury",
       desc: "A fresh, herby classic with mint and thulasi.",
       image: "/brands/gulpit/mint_thulasi_chutney.png",
@@ -88,6 +93,7 @@ export default function GulpitPage() {
       id: "gochujang-onion",
       name: "Gochujang Onion",
       tag: "KOREAN-INSPIRED",
+      packSize: "310 g",
       category: "savoury",
       desc: "Spicy Korean-inspired roasted onion spread.",
       image: "/brands/gulpit/gochujang_onion.png",
@@ -96,11 +102,12 @@ export default function GulpitPage() {
       accent: "#f97316",
     },
 
-    // Row 2: Fruit Fusion & Exotic Collection
+    // Row 2: Fruit Fusion & Exotic Collection (310 g)
     {
       id: "schezwan-mango",
       name: "Schezwan Mango",
       tag: "SWEET MEETS HEAT",
+      packSize: "310 g",
       category: "fruit",
       desc: "Sweet mango with a fiery kick of garlic and ginger.",
       image: "/brands/gulpit/schezwan_mango.png",
@@ -112,6 +119,7 @@ export default function GulpitPage() {
       id: "pina-colada",
       name: "Tropical Pina Colada",
       tag: "TROPICAL BLISS",
+      packSize: "310 g",
       category: "fruit",
       desc: "Sun-ripened pineapple & creamy coconut bliss.",
       image: "/brands/gulpit/tropical_pina_colada.png",
@@ -123,6 +131,7 @@ export default function GulpitPage() {
       id: "tender-coconut-chilli",
       name: "Tender Coconut Chilli",
       tag: "CREAMY WARMTH",
+      packSize: "310 g",
       category: "fruit",
       desc: "Creamy coconut pulp touched with mild green chilli warmth.",
       image: "/brands/gulpit/tender_coconut_chilli.png",
@@ -134,6 +143,7 @@ export default function GulpitPage() {
       id: "tandoori-jackfruit",
       name: "Tandoori BBQ Jackfruit",
       tag: "SMOKY FUSION",
+      packSize: "310 g",
       category: "fruit",
       desc: "Smoky tandoori spices with tender jackfruit.",
       image: "/brands/gulpit/tandoori_jackfruit.png",
@@ -145,12 +155,140 @@ export default function GulpitPage() {
       id: "gochujang-banana",
       name: "Korean Gochujang Banana",
       tag: "KOREAN FUSION",
+      packSize: "310 g",
       category: "fruit",
       desc: "Caramelized banana with fermented Korean red chilli.",
       image: "/brands/gulpit/gochujang_banana.png",
       ingredients: "Caramelized Banana, Fermented Red Chilli Paste, Sesame",
       pairings: "Grain bowls, savory waffles and sweet-heat dipping",
       accent: "#fbbf24",
+    },
+  ];
+
+  // Format 02: All 10 Compact 100ml (3.4 FL OZ) Squeeze Tubes
+  const tubes100ml: FlavourItem[] = [
+    // Row 1: Savoury Spreads (100 ml / 3.4 fl oz)
+    {
+      id: "tube-gochujang-onion",
+      name: "Gochujang Onion",
+      tag: "KOREAN-INSPIRED",
+      packSize: "100 ml • 3.4 fl oz",
+      category: "savoury",
+      desc: "Compact squeeze tube of spicy Korean-inspired roasted onion spread.",
+      image: "/brands/gulpit/tubes_100ml/gochujang_onion_100ml.png",
+      ingredients: "Roasted Onion, Bird's Eye Chilli, Fermented Gochujang, Pure Rice Bran Oil",
+      pairings: "Travel wraps, sandwiches, rice bowls and quick savoury dips",
+      accent: "#f97316",
+    },
+    {
+      id: "tube-miso-garlic",
+      name: "Miso Ginger Garlic",
+      tag: "JAPANESE-INSPIRED",
+      packSize: "100 ml • 3.4 fl oz",
+      category: "savoury",
+      desc: "Rich Japanese-inspired umami ginger, garlic, curry leaf and miso spread.",
+      image: "/brands/gulpit/tubes_100ml/miso_ginger_garlic_100ml.png",
+      ingredients: "Ginger, Garlic, Curry Leaf, Fermented Miso, Pure Rice Bran Oil",
+      pairings: "Noodles, lunchbox bowls, dumplings and stir-fry wraps",
+      accent: "#eab308",
+    },
+    {
+      id: "tube-mint-thulasi",
+      name: "Mint & Thulasi Chutney",
+      tag: "INDIAN-INSPIRED",
+      packSize: "100 ml • 3.4 fl oz",
+      category: "savoury",
+      desc: "Refreshing garden mint, coriander and sacred thulasi savoury spread.",
+      image: "/brands/gulpit/tubes_100ml/mint_thulasi_chutney_100ml.png",
+      ingredients: "Fresh Mint, Coriander, Sacred Thulasi, Pure Rice Bran Oil",
+      pairings: "Samosas, tiffin rolls, parathas and on-the-go snacks",
+      accent: "#22c55e",
+    },
+    {
+      id: "tube-bbq-tomato",
+      name: "BBQ Tomato Chutney",
+      tag: "INDIAN-INSPIRED",
+      packSize: "100 ml • 3.4 fl oz",
+      category: "savoury",
+      desc: "Smoky Indian-inspired vine tomato, onion and aromatic spice chutney.",
+      image: "/brands/gulpit/tubes_100ml/bbq_tomato_chutney_100ml.png",
+      ingredients: "Vine Tomato, Roasted Onion, Aromatic Spices, Pure Rice Bran Oil",
+      pairings: "Burgers, grilled toasties, rolls and crispy snacks",
+      accent: "#ef4444",
+    },
+    {
+      id: "tube-coconut-brahmi",
+      name: "Tender Coconut & Brahmi Chutney",
+      tag: "INDIAN-INSPIRED",
+      packSize: "100 ml • 3.4 fl oz",
+      category: "savoury",
+      desc: "Nourishing tender coconut blended with memory-boosting brahmi and green chilli.",
+      image: "/brands/gulpit/tubes_100ml/tender_coconut_brahmi_100ml.png",
+      ingredients: "Tender Coconut, Fresh Brahmi Leaves, Green Chilli, Pure Rice Bran Oil",
+      pairings: "Dosa, idli, millet wraps, crackers and wholesome breakfast plates",
+      accent: "#14b8a6",
+    },
+
+    // Row 2: Fruit & Fusion Spreads (100 ml / 3.4 fl oz)
+    {
+      id: "tube-pina-colada",
+      name: "Tropical Pina Colada",
+      tag: "FRUIT SPREAD",
+      packSize: "100 ml • 3.4 fl oz",
+      category: "fruit",
+      desc: "Sun-ripened pineapple, creamy coconut and coconut blossom spread.",
+      image: "/brands/gulpit/tubes_100ml/tropical_pina_colada_100ml.png",
+      ingredients: "Queen Pineapple, Coconut Pulp, Coconut Blossom Nectar",
+      pairings: "Toast, travel pancakes, croissants and fruit bowls",
+      accent: "#facc15",
+    },
+    {
+      id: "tube-tender-coconut-chilli",
+      name: "Tender Coconut Chilli",
+      tag: "CREAMY & SPICY SPREAD",
+      packSize: "100 ml • 3.4 fl oz",
+      category: "fruit",
+      desc: "Silky tender coconut balanced with vibrant red chilli warmth.",
+      image: "/brands/gulpit/tubes_100ml/tender_coconut_chilli_100ml.png",
+      ingredients: "Tender Coconut Pulp, Red Chilli, Natural Sea Salt",
+      pairings: "Artisan crackers, sandwiches, cheese boards and wraps",
+      accent: "#38bdf8",
+    },
+    {
+      id: "tube-tandoori-jackfruit",
+      name: "Tandoori BBQ Jackfruit",
+      tag: "SMOKY & SAVOURY SPREAD",
+      packSize: "100 ml • 3.4 fl oz",
+      category: "fruit",
+      desc: "Tender jackfruit infused with smoky paprika and bold tandoori spices.",
+      image: "/brands/gulpit/tubes_100ml/tandoori_jackfruit_100ml.png",
+      ingredients: "Jackfruit, Tandoori Spices, Smoked Paprika, Pure Rice Bran Oil",
+      pairings: "Sliders, flatbreads, wraps and grilled picnic bites",
+      accent: "#f97316",
+    },
+    {
+      id: "tube-schezwan-mango",
+      name: "Schezwan Mango",
+      tag: "SWEET & FIERY DIP",
+      packSize: "100 ml • 3.4 fl oz",
+      category: "fruit",
+      desc: "Ripe mango sweetness meets fiery chilli, garlic and fresh ginger.",
+      image: "/brands/gulpit/tubes_100ml/schezwan_mango_100ml.png",
+      ingredients: "Alphonso Mango, Red Chilli, Garlic, Fresh Ginger",
+      pairings: "Spring rolls, Snackys chips, momos and crispy wraps",
+      accent: "#fb923c",
+    },
+    {
+      id: "tube-gochujang-banana",
+      name: "Korean-Style Gochujang Banana",
+      tag: "SWEET & SAVOURY CHILLI DIP",
+      packSize: "100 ml • 3.4 fl oz",
+      category: "fruit",
+      desc: "Sweet banana paired with fermented Korean gochujang and roasted garlic.",
+      image: "/brands/gulpit/tubes_100ml/gochujang_banana_100ml.png",
+      ingredients: "Ripe Banana, Fermented Gochujang, Garlic, Sesame",
+      pairings: "Savoury waffles, toasties, grain bowls and dipping snacks",
+      accent: "#e11d48",
     },
   ];
 
@@ -376,9 +514,31 @@ export default function GulpitPage() {
         </section>
 
         {/* ========================================================================= */}
-        {/* SECTION 3: 10 BOLD FLAVOURS. ONE CLEAN PROMISE. */}
+        {/* SECTION 3A: FORMAT 01 — 310 g FAMILY SQUEEZE BOTTLES                      */}
         {/* ========================================================================= */}
-        <section id="flavours" className="mb-28 sm:mb-36">
+        <section id="flavours" className="mb-24 sm:mb-32 scroll-mt-24">
+          {/* Format Distinction Banner & Quick Jump */}
+          <div className="flex flex-wrap items-center justify-between gap-4 pb-6 mb-8 border-b border-white/10">
+            <div className="inline-flex items-center gap-2.5 px-4 py-1.5 rounded-full border border-[#00BFFF]/50 bg-[#00BFFF]/10 shadow-[0_0_20px_rgba(0,191,255,0.2)]">
+              <span className="w-2 h-2 rounded-full bg-[#00BFFF] shadow-[0_0_8px_#00BFFF]" />
+              <span
+                className="text-[11px] sm:text-xs font-mono tracking-[0.22em] text-[#00BFFF] uppercase font-semibold"
+                style={{ fontFamily: "'Montserrat', sans-serif" }}
+              >
+                {t.gulpit.pack310Badge}
+              </span>
+            </div>
+
+            <a
+              href="#pack-100ml"
+              className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full border border-amber-400/40 hover:border-amber-400 bg-amber-400/5 hover:bg-amber-400/15 text-[11px] sm:text-xs text-amber-300 font-mono tracking-wider uppercase transition-all"
+              style={{ fontFamily: "'Montserrat', sans-serif" }}
+            >
+              <span>{t.gulpit.pack100Badge}</span>
+              <span>↓</span>
+            </a>
+          </div>
+
           {/* Section Header */}
           <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12 sm:mb-16">
             <div>
@@ -406,7 +566,7 @@ export default function GulpitPage() {
             </p>
           </div>
 
-          {/* 10 Flavours Grid: 2 Rows of 5 Bottles exactly like template */}
+          {/* 10 Flavours Grid: 2 Rows of 5 (310 g Bottles) */}
           <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-6 sm:gap-8 lg:gap-6 xl:gap-8">
             {flavours.map((item) => (
               <div
@@ -422,17 +582,22 @@ export default function GulpitPage() {
                     style={{ backgroundColor: item.accent }}
                   />
 
-                  {/* Bottle PNG */}
+                  {/* 310g Bottle Cutout PNG */}
                   <div className="relative w-full h-full">
                     <Image
                       src={item.image}
-                      alt={item.name}
+                      alt={`${item.name} — 310g`}
                       fill
                       sizes="(max-width: 640px) 50vw, (max-width: 1024px) 33vw, 20vw"
                       className="object-contain object-bottom drop-shadow-[0_15px_30px_rgba(0,0,0,0.95)] group-hover:scale-105 transition-transform duration-500"
                     />
                   </div>
                 </div>
+
+                {/* Pack Weight Pill */}
+                <span className="px-2.5 py-0.5 rounded-full border border-[#00BFFF]/35 bg-[#00BFFF]/10 text-[10px] font-mono tracking-widest text-[#00BFFF] uppercase mb-2">
+                  {item.packSize}
+                </span>
 
                 {/* Title */}
                 <h3
@@ -457,6 +622,123 @@ export default function GulpitPage() {
                 >
                   <span>{t.gulpit.viewDetails}</span>
                   <ArrowRight className="w-3 h-3 text-[#00BFFF]" />
+                </button>
+              </div>
+            ))}
+          </div>
+        </section>
+
+        {/* ========================================================================= */}
+        {/* SECTION 3B: FORMAT 02 — 100 ml (3.4 FL OZ) COMPACT SQUEEZE TUBES          */}
+        {/* ========================================================================= */}
+        <section
+          id="pack-100ml"
+          className="pt-20 sm:pt-28 mb-28 sm:mb-36 border-t border-white/15 scroll-mt-24"
+        >
+          {/* Distinct Format 02 Badge Bar */}
+          <div className="flex flex-wrap items-center justify-between gap-4 mb-8">
+            <div className="inline-flex items-center gap-2.5 px-4 py-1.5 rounded-full border border-amber-400/50 bg-amber-400/10 shadow-[0_0_20px_rgba(251,191,36,0.18)]">
+              <span className="w-2 h-2 rounded-full bg-amber-400 shadow-[0_0_8px_#fbbf24]" />
+              <span
+                className="text-[11px] sm:text-xs font-mono tracking-[0.22em] text-amber-300 uppercase font-semibold"
+                style={{ fontFamily: "'Montserrat', sans-serif" }}
+              >
+                {t.gulpit.pack100Badge}
+              </span>
+            </div>
+
+            <a
+              href="#flavours"
+              className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full border border-white/15 hover:border-[#00BFFF]/60 bg-white/5 text-[11px] sm:text-xs text-neutral-300 hover:text-white font-mono tracking-wider uppercase transition-all"
+              style={{ fontFamily: "'Montserrat', sans-serif" }}
+            >
+              <span>↑</span>
+              <span>{t.gulpit.pack310Badge}</span>
+            </a>
+          </div>
+
+          {/* Section Header */}
+          <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12 sm:mb-16">
+            <div>
+              <div className="flex items-center gap-2 mb-2">
+                <span className="w-2 h-2 rounded-full bg-amber-400 shadow-[0_0_8px_#fbbf24]" />
+                <span
+                  className="text-xs font-semibold tracking-[0.28em] text-amber-300/90 uppercase"
+                  style={{ fontFamily: "'Montserrat', sans-serif" }}
+                >
+                  {t.gulpit.pack100Eyebrow}
+                </span>
+              </div>
+
+              <h2
+                className="text-3xl sm:text-4xl lg:text-5xl font-bold text-white tracking-tight"
+                style={{ fontFamily: "'Montserrat', sans-serif" }}
+              >
+                {t.gulpit.pack100Title}
+              </h2>
+            </div>
+
+            <p className="text-sm sm:text-base text-neutral-300 font-light max-w-md leading-relaxed">
+              {t.gulpit.pack100Subtitle}
+            </p>
+          </div>
+
+          {/* 10 Compact 100ml Squeeze Tubes Grid: 2 Rows of 5 Cutouts (Scaled Compactly) */}
+          <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-6 sm:gap-8 lg:gap-6 xl:gap-8">
+            {tubes100ml.map((item) => (
+              <div
+                key={item.id}
+                className="flex flex-col items-center text-center group cursor-pointer"
+                onClick={() => setSelectedFlavour(item)}
+              >
+                {/* Compact Tube Cutout Showcase (Proportionally smaller than 310g bottles) */}
+                <div className="relative w-full aspect-[9/16] max-h-[285px] flex items-center justify-center mb-4">
+                  {/* Subtle Floor Glow */}
+                  <div
+                    className="absolute bottom-2 w-2/3 h-7 rounded-full blur-xl opacity-20 group-hover:opacity-45 transition-opacity"
+                    style={{ backgroundColor: item.accent }}
+                  />
+
+                  {/* 100ml Squeeze Tube Cutout PNG */}
+                  <div className="relative w-full h-full">
+                    <Image
+                      src={item.image}
+                      alt={`${item.name} — 100ml Squeeze Tube`}
+                      fill
+                      sizes="(max-width: 640px) 45vw, (max-width: 1024px) 30vw, 18vw"
+                      className="object-contain object-bottom drop-shadow-[0_14px_28px_rgba(0,0,0,0.95)] group-hover:scale-105 transition-transform duration-500"
+                    />
+                  </div>
+                </div>
+
+                {/* Distinct 100ml Volume Badge */}
+                <span className="px-2.5 py-0.5 rounded-full border border-amber-400/40 bg-amber-400/10 text-[10px] font-mono tracking-wider text-amber-300 uppercase mb-2">
+                  {item.packSize}
+                </span>
+
+                {/* Title */}
+                <h3
+                  className="text-sm sm:text-base font-semibold text-white tracking-tight mb-1.5 group-hover:text-amber-300 transition-colors"
+                  style={{ fontFamily: "'Montserrat', sans-serif" }}
+                >
+                  {item.name}
+                </h3>
+
+                {/* Short Description */}
+                <p className="text-xs text-neutral-400 font-light leading-relaxed mb-4 line-clamp-2 px-1">
+                  {item.desc}
+                </p>
+
+                {/* View Details Pill Button */}
+                <button
+                  onClick={(e) => {
+                    e.stopPropagation();
+                    setSelectedFlavour(item);
+                  }}
+                  className="inline-flex items-center gap-1.5 px-4 py-1.5 rounded-full border border-white/20 hover:border-amber-400 bg-black/40 hover:bg-amber-400/10 text-[11px] sm:text-xs text-neutral-300 hover:text-white font-light tracking-wide transition-all duration-300 mt-auto"
+                >
+                  <span>{t.gulpit.viewDetails}</span>
+                  <ArrowRight className="w-3 h-3 text-amber-400" />
                 </button>
               </div>
             ))}
@@ -638,7 +920,7 @@ export default function GulpitPage() {
                   className="text-xs font-mono tracking-widest uppercase font-semibold block mb-1"
                   style={{ color: selectedFlavour.accent }}
                 >
-                  {selectedFlavour.tag} &bull; 310 g
+                  {selectedFlavour.tag} &bull; {selectedFlavour.packSize}
                 </span>
                 <h3 className="text-2xl sm:text-3xl font-bold text-white mb-2">
                   {selectedFlavour.name}
