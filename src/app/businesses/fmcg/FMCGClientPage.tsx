@@ -501,11 +501,8 @@ export default function FMCGPage() {
           <Link href="/team" className="text-neutral-300 hover:text-white transition-colors">
             {t.nav.ourTeam}
           </Link>
-          <Link href="/businesses/aerospace-defence" className="text-neutral-300 hover:text-white transition-colors">
-            {t.nav.aerospace}
-          </Link>
-          <Link href="/businesses/energy" className="text-neutral-300 hover:text-white transition-colors">
-            {t.nav.energy}
+          <Link href="/businesses/brahm" className="text-neutral-300 hover:text-white transition-colors">
+            {t.nav.brahm}
           </Link>
           <span className="text-[#00BFFF] relative font-medium">
             {t.nav.fmcg}

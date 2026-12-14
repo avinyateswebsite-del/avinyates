@@ -12,6 +12,20 @@ const nextConfig: NextConfig = {
       },
     },
   },
+  async redirects() {
+    return [
+      {
+        source: "/businesses/aerospace-defence",
+        destination: "/businesses/brahm",
+        permanent: true,
+      },
+      {
+        source: "/businesses/energy",
+        destination: "/businesses/brahm",
+        permanent: true,
+      },
+    ];
+  },
 };
 
 export default nextConfig;

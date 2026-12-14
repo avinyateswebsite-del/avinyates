@@ -5,14 +5,14 @@ import ContactClientPage from "./ContactClientPage";
 export const metadata: Metadata = {
   title: "Contact Us | Avinyates India",
   description:
-    "Get in touch with Avinyates India. Connect with our executive leadership, FMCG distribution teams (Gulpit & Snackys), Aerospace & Defence divisions, or Clean Energy researchers.",
+    "Get in touch with Avinyates India. Connect with our executive leadership, FMCG distribution teams (Gulpit & Snackys), or BRAHM (Aerospace, Defence & Clean Energy).",
   alternates: {
     canonical: `${SITE_URL}/contact`,
   },
   openGraph: {
     title: "Contact Us | Avinyates India - Inspiring Innovation",
     description:
-      "Partner with Avinyates India. Direct corporate contact channels for FMCG, Aerospace & Defence, and Clean Energy ventures.",
+      "Partner with Avinyates India. Direct corporate contact channels for FMCG and BRAHM (Aerospace, Defence & Clean Energy).",
     url: `${SITE_URL}/contact`,
     siteName: SITE_CONFIG.name,
     images: [

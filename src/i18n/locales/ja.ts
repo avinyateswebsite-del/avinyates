@@ -16,6 +16,8 @@ const ja: TranslationKeys = {
     ourTeam: "チーム紹介",
     businesses: "事業案内",
     fmcg: "FMCG（食品・日用品）",
+    brahm: "BRAHM",
+    brahmSub: "航空宇宙・防衛・エネルギー",
     aerospace: "航空宇宙・防衛",
     energy: "クリーンエネルギー",
     selectLanguage: "言語を選択",
@@ -45,7 +47,7 @@ const ja: TranslationKeys = {
         name: "航空宇宙・防衛",
         role: "航空力学・自律制御システム",
         desc: "次世代の航空宇宙性能を切り開く、推進工学エンジニアと防衛技術エキスパート。",
-        tag: "防衛",
+        tag: "BRAHM • 防衛",
       },
       {
         name: "食品革新・栄養科学",
@@ -57,7 +59,7 @@ const ja: TranslationKeys = {
         name: "次世代エネルギー",
         role: "水素＆トリウムSMR • 原子燃料電池",
         desc: "水素、トリウム小型モジュール炉（SMR）、原子燃料電池などの革新的領域への参入を推進。",
-        tag: "エネルギー",
+        tag: "BRAHM • エネルギー",
         subItems: [
           {
             title: "水素エネルギー",
@@ -75,6 +77,19 @@ const ja: TranslationKeys = {
       },
     ],
   },
+  brahm: {
+      "eyebrow": "AVINYATES 宇宙・防衛・次世代エネルギー",
+      "companyName": "BRAHM",
+      "tagline": "EXPLORE BETTER — より優れた探求へ",
+      "heroTitle": "航空宇宙・防衛・次世代クリーンエネルギーの統合企業",
+      "heroDesc": "BRAHMは、Avinyates Indiaの自律型航空宇宙プラットフォーム、精密防衛システム、宇宙推進技術、そして次世代クリーンエネルギー開発を一つに統合したフロンティア企業です。",
+      "aerospaceSectionBadge": "部門 01 / 航空宇宙・防衛システム",
+      "energySectionBadge": "部門 02 / 次世代クリーンエネルギー",
+      "exploreAerospace": "航空宇宙・防衛",
+      "exploreEnergy": "次世代エネルギー",
+      "footerCopyright": "© 2026 BRAHM — An Avinyates India Enterprise. Explore Better."
+  },
+
   energy: {
     badge: "04 / エネルギー",
     titleLine1: "次世代の",

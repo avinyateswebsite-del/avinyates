@@ -567,11 +567,11 @@ export default function GulpitPage() {
           <Link href="/snackys" className="text-neutral-300 hover:text-white transition-colors">
             SNACKYS
           </Link>
-          <Link href="/businesses/aerospace-defence" className="text-neutral-300 hover:text-white transition-colors">
-            {t.nav.aerospace}
+          <Link href="/businesses/brahm" className="text-neutral-300 hover:text-white transition-colors">
+            {t.nav.brahm}
           </Link>
-          <Link href="/businesses/energy" className="text-neutral-300 hover:text-white transition-colors">
-            {t.nav.energy}
+          <Link href="/contact" className="text-neutral-300 hover:text-white transition-colors">
+            {t.common.getInTouch}
           </Link>
         </div>
 

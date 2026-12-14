@@ -14,6 +14,8 @@ const en = {
     ourTeam: "Our Team",
     businesses: "Businesses",
     fmcg: "FMCG",
+    brahm: "BRAHM",
+    brahmSub: "Aerospace • Defence • Energy",
     aerospace: "AEROSPACE & DEFENCE",
     energy: "ENERGY",
     selectLanguage: "Select Language",
@@ -43,7 +45,7 @@ const en = {
         name: "Frontier Aerospace & Defence",
         role: "Aeronautics & Autonomous Systems",
         desc: "Distinguished propulsion engineers and defense technology veterans pioneering next-generation aerospace capabilities.",
-        tag: "DEFENCE",
+        tag: "BRAHM • DEFENCE",
       },
       {
         name: "Food Revolution & Nutrition",
@@ -55,7 +57,7 @@ const en = {
         name: "Next-Generation Energy",
         role: "Hydrogen & Thorium SMRs • Nuclear Fuel Cells",
         desc: "Planning to enter hydrogen, Thorium-based Small Medium Reactors (SMRs), and nuclear fuel cell innovation in the future.",
-        tag: "ENERGY",
+        tag: "BRAHM • ENERGY",
         subItems: [
           {
             title: "Hydrogen Energy",
@@ -73,6 +75,19 @@ const en = {
       },
     ],
   },
+  brahm: {
+      "eyebrow": "AVINYATES SPACE, DEFENCE & ENERGY",
+      "companyName": "BRAHM",
+      "tagline": "EXPLORE BETTER",
+      "heroTitle": "Unified Aerospace, Defence & Clean Energy",
+      "heroDesc": "BRAHM unites Avinyates India's sovereign aerospace platforms, precision defence systems, space propulsion, and next-generation clean energy architectures under one frontier enterprise.",
+      "aerospaceSectionBadge": "WING 01 / AEROSPACE, SPACE & DEFENCE",
+      "energySectionBadge": "WING 02 / NEXT-GENERATION CLEAN ENERGY",
+      "exploreAerospace": "Aerospace & Defence",
+      "exploreEnergy": "Next-Gen Energy",
+      "footerCopyright": "© 2026 BRAHM — An Avinyates India Enterprise. Explore Better."
+  },
+
   energy: {
     badge: "04 / ENERGY",
     titleLine1: "Next-Generation",

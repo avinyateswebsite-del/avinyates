@@ -114,15 +114,13 @@ export default function TeamPage() {
 
       {/* Footer - Minimalist Boxless */}
       <footer className="relative z-10 w-full py-14 px-6 sm:px-10 md:px-14 lg:px-20 flex flex-col sm:flex-row items-center justify-between text-xs text-neutral-500 gap-4">
-        <div>© 2026 AVINYATES INDIA. All Rights Reserved.</div>
+        <div>© 2026 AVINYATES INDIA. {t.common.allRightsReserved}</div>
         <div className="flex items-center gap-6">
-          <Link href="/" className="text-neutral-400 hover:text-white transition-colors">Home</Link>
+          <Link href="/" className="text-neutral-400 hover:text-white transition-colors">{t.common.returnHome}</Link>
           <span className="text-neutral-600">•</span>
-          <Link href="/businesses/fmcg" className="text-neutral-400 hover:text-white transition-colors">FMCG</Link>
+          <Link href="/businesses/fmcg" className="text-neutral-400 hover:text-white transition-colors">{t.nav.fmcg}</Link>
           <span className="text-neutral-600">•</span>
-          <Link href="/businesses/aerospace-defence" className="text-neutral-400 hover:text-white transition-colors">Aerospace &amp; Defence</Link>
-          <span className="text-neutral-600">•</span>
-          <Link href="/businesses/energy" className="text-neutral-400 hover:text-white transition-colors">Energy</Link>
+          <Link href="/businesses/brahm" className="text-neutral-400 hover:text-white transition-colors">{t.nav.brahm}</Link>
         </div>
       </footer>
     </div>

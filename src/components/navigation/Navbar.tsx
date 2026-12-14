@@ -143,27 +143,20 @@ export default function Navbar({ currentPath = "/" }: NavbarProps) {
                     <span className="w-1.5 h-1.5 rounded-full bg-[#00BFFF] opacity-0 group-hover:opacity-100 transition-opacity shrink-0" />
                   </Link>
 
-                  {/* Aerospace and Defence */}
+                  {/* BRAHM — Aerospace, Defence & Energy */}
                   <Link
-                    href="/businesses/aerospace-defence"
+                    href="/businesses/brahm"
                     onClick={() => setDropdownOpen(false)}
                     className="group flex items-center justify-between gap-3 px-4 py-2.5 rounded-xl hover:bg-white/10 transition-all duration-200"
                   >
-                    <span className="text-neutral-300 group-hover:text-white text-sm font-light tracking-widest uppercase transition-all">
-                      {t.nav.aerospace}
-                    </span>
-                    <span className="w-1.5 h-1.5 rounded-full bg-[#00BFFF] opacity-0 group-hover:opacity-100 transition-opacity shrink-0" />
-                  </Link>
-
-                  {/* Energy */}
-                  <Link
-                    href="/businesses/energy"
-                    onClick={() => setDropdownOpen(false)}
-                    className="group flex items-center justify-between gap-3 px-4 py-2.5 rounded-xl hover:bg-white/10 transition-all duration-200"
-                  >
-                    <span className="text-neutral-300 group-hover:text-white text-sm font-light tracking-widest uppercase transition-all">
-                      {t.nav.energy}
-                    </span>
+                    <div className="flex flex-col">
+                      <span className="text-neutral-200 group-hover:text-white text-sm font-medium tracking-widest uppercase transition-all">
+                        {t.nav.brahm}
+                      </span>
+                      <span className="text-[10px] text-neutral-400 group-hover:text-[#38bdf8] font-light tracking-wider transition-colors mt-0.5">
+                        {t.nav.brahmSub}
+                      </span>
+                    </div>
                     <span className="w-1.5 h-1.5 rounded-full bg-[#00BFFF] opacity-0 group-hover:opacity-100 transition-opacity shrink-0" />
                   </Link>
                 </div>
@@ -301,18 +294,12 @@ export default function Navbar({ currentPath = "/" }: NavbarProps) {
                 {t.nav.fmcg}
               </Link>
               <Link
-                href="/businesses/aerospace-defence"
+                href="/businesses/brahm"
                 onClick={() => setMobileMenuOpen(false)}
-                className="text-white hover:text-cyan-400 pl-4 py-1.5 text-sm"
+                className="text-white hover:text-cyan-400 pl-4 py-1.5 text-sm flex flex-col"
               >
-                {t.nav.aerospace}
-              </Link>
-              <Link
-                href="/businesses/energy"
-                onClick={() => setMobileMenuOpen(false)}
-                className="text-white hover:text-cyan-400 pl-4 py-1.5 text-sm"
-              >
-                {t.nav.energy}
+                <span className="font-medium">{t.nav.brahm}</span>
+                <span className="text-[11px] text-neutral-400 font-light">{t.nav.brahmSub}</span>
               </Link>
             </div>
 

@@ -5,7 +5,7 @@ import HomeClientPage from "./HomeClientPage";
 export const metadata: Metadata = {
   title: "AVINYATES INDIA | Inspiring Innovation",
   description:
-    "Avinyates India is a global conglomerate pioneering innovation across FMCG (Gulpit & Snackys), Aerospace & Defence, and Clean Energy (Hydrogen & Thorium SMRs).",
+    "Avinyates India is a global conglomerate pioneering innovation across FMCG (Gulpit & Snackys) and BRAHM (Aerospace, Defence & Clean Energy).",
   alternates: {
     canonical: SITE_URL,
   },
@@ -43,7 +43,7 @@ export default function HomePage() {
         name: "What brands belong to Avinyates India?",
         acceptedAnswer: {
           "@type": "Answer",
-          text: "Avinyates India owns Gulpit (100% natural cold-pressed fruit spreads and chutneys) and Snackys (low-temperature vacuum-cooked root and fruit chips with up to 70% less oil), alongside frontier divisions in Aerospace and Clean Energy.",
+          text: "Avinyates India owns Gulpit (100% natural vacuum-concentrated fruit spreads and chutneys), Snackys (low-temperature vacuum-cooked root and fruit chips with up to 70% less oil), and BRAHM (its unified Aerospace, Defence, and Next-Generation Clean Energy company).",
         },
       },
       {

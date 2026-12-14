@@ -37,15 +37,9 @@
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://www.avinyates.com/businesses/aerospace-defence</loc>
-    <lastmod>2026-11-10</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://www.avinyates.com/businesses/energy</loc>
-    <lastmod>2026-11-10</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.85</priority>
+    <loc>https://www.avinyates.com/businesses/brahm</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
   </url>
 </urlset>

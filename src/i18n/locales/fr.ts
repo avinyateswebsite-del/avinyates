@@ -16,6 +16,8 @@ const fr: TranslationKeys = {
     ourTeam: "Notre Équipe",
     businesses: "Entreprises",
     fmcg: "FMCG (Agroalimentaire)",
+    brahm: "BRAHM",
+    brahmSub: "Aérospatiale • Défense • Énergie",
     aerospace: "AÉROSPATIALE & DÉFENSE",
     energy: "ÉNERGIE",
     selectLanguage: "Choisir la Langue",
@@ -45,7 +47,7 @@ const fr: TranslationKeys = {
         name: "Aérospatiale & Défense de Pointe",
         role: "Aéronautique & Systèmes Autonomes",
         desc: "Des ingénieurs en propulsion émérites et des experts en technologies de défense pionniers des capacités aérospatiales de nouvelle génération.",
-        tag: "DÉFENSE",
+        tag: "BRAHM • DÉFENSE",
       },
       {
         name: "Révolution Alimentaire & Nutrition",
@@ -57,7 +59,7 @@ const fr: TranslationKeys = {
         name: "Énergie de Prochaine Génération",
         role: "Hydrogène & SMR au Thorium • Piles à Combustible Nucléaires",
         desc: "Projets d'expansion vers l'hydrogène, les petits réacteurs modulaires au thorium (SMR) et les piles à combustible nucléaires.",
-        tag: "ÉNERGIE",
+        tag: "BRAHM • ÉNERGIE",
         subItems: [
           {
             title: "Énergie Hydrogène",
@@ -75,6 +77,19 @@ const fr: TranslationKeys = {
       },
     ],
   },
+  brahm: {
+      "eyebrow": "AVINYATES ESPACE, DÉFENSE & ÉNERGIE",
+      "companyName": "BRAHM",
+      "tagline": "EXPLORE BETTER",
+      "heroTitle": "Aérospatiale, Défense et Énergie Propre Unifiées",
+      "heroDesc": "BRAHM réunit les plateformes aérospatiales souveraines, les systèmes de défense de précision et les technologies d'énergie propre de nouvelle génération d'Avinyates India au sein d'une seule entreprise.",
+      "aerospaceSectionBadge": "PÔLE 01 / AÉROSPATIALE, ESPACE & DÉFENSE",
+      "energySectionBadge": "PÔLE 02 / ÉNERGIE PROPRE NOUVELLE GÉNÉRATION",
+      "exploreAerospace": "Aérospatiale & Défense",
+      "exploreEnergy": "Énergie Propre",
+      "footerCopyright": "© 2026 BRAHM — Une entreprise Avinyates India. Explore Better."
+  },
+
   energy: {
     badge: "04 / ÉNERGIE",
     titleLine1: "ÉNERGIE DE",

@@ -45,15 +45,11 @@ export function generateOrganizationSchema() {
       },
       {
         "@type": "Organization",
-        name: "Avinyates Aerospace & Defence",
-        description: "Autonomous unmanned systems, advanced propulsion, and precision defence avionics.",
-        url: `${SITE_URL}/businesses/aerospace-defence`,
-      },
-      {
-        "@type": "Organization",
-        name: "Avinyates Energy",
-        description: "Next-generation green hydrogen, thorium SMRs, and nuclear fuel cells.",
-        url: `${SITE_URL}/businesses/energy`,
+        name: "BRAHM",
+        slogan: "Explore Better",
+        description:
+          "Unified Aerospace, Precision Defence, Space Propulsion, and Next-Generation Clean Energy (Green Hydrogen, Thorium SMRs, and Nuclear Fuel Cells).",
+        url: `${SITE_URL}/businesses/brahm`,
       },
     ],
   };
