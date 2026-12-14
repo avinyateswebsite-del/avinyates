@@ -57,63 +57,85 @@ export default function BrahmClientPage() {
         {/* HERO SECTION: BRAHM BRAND LOCKUP & UNIFIED MISSION                        */}
         {/* ========================================================================= */}
         <section className="pb-20 sm:pb-28 border-b border-white/10">
-          <div className="max-w-5xl">
-            {/* Eyebrow */}
-            <div className="flex items-center gap-2.5 mb-6 sm:mb-8">
-              <span className="w-6 h-[2px] bg-[#38bdf8] rounded-full shadow-[0_0_12px_#38bdf8]" />
-              <span
-                className="text-[11px] sm:text-xs md:text-sm tracking-[0.32em] text-[#38bdf8] uppercase font-semibold"
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+            {/* Left Column: Logo, Headline, Description & Anchor Pills */}
+            <div className="lg:col-span-7">
+              {/* Eyebrow */}
+              <div className="flex items-center gap-2.5 mb-6 sm:mb-8">
+                <span className="w-6 h-[2px] bg-[#38bdf8] rounded-full shadow-[0_0_12px_#38bdf8]" />
+                <span
+                  className="text-[11px] sm:text-xs md:text-sm tracking-[0.32em] text-[#38bdf8] uppercase font-semibold"
+                  style={{ fontFamily: "'Montserrat', sans-serif" }}
+                >
+                  {t.brahm.eyebrow}
+                </span>
+              </div>
+
+              {/* Official BRAHM Chrome Logo Lockup */}
+              <div className="relative w-full max-w-[320px] sm:max-w-[440px] md:max-w-[520px] aspect-[908/282] mb-8 sm:mb-10">
+                <div className="absolute -inset-4 bg-[#00BFFF]/10 rounded-full blur-3xl pointer-events-none" />
+                <Image
+                  src="/brands/brahm/brahm_logo.png"
+                  alt="BRAHM — Explore Better"
+                  fill
+                  priority
+                  sizes="(max-width: 640px) 320px, (max-width: 1024px) 440px, 520px"
+                  className="object-contain object-left drop-shadow-[0_10px_35px_rgba(0,191,255,0.22)]"
+                />
+              </div>
+
+              {/* Unified Headline */}
+              <h1
+                className="text-3xl sm:text-4xl md:text-5xl lg:text-[52px] xl:text-6xl text-white font-light leading-[1.12] tracking-tight drop-shadow-[0_2px_20px_rgba(0,0,0,0.9)]"
                 style={{ fontFamily: "'Montserrat', sans-serif" }}
               >
-                {t.brahm.eyebrow}
-              </span>
+                {t.brahm.heroTitle}
+              </h1>
+
+              {/* Unified Description */}
+              <p className="mt-5 sm:mt-6 text-base sm:text-lg md:text-xl text-neutral-300 font-light max-w-2xl leading-relaxed drop-shadow-[0_2px_12px_rgba(0,0,0,0.9)]">
+                {t.brahm.heroDesc}
+              </p>
+
+              {/* Quick Wing Anchor Pills */}
+              <div className="mt-8 sm:mt-10 flex flex-wrap items-center gap-3.5 sm:gap-4">
+                <a
+                  href="#aerospace-defence"
+                  className="inline-flex items-center gap-2.5 px-6 py-2.5 rounded-full border border-[#38bdf8]/60 hover:border-[#38bdf8] bg-black/40 hover:bg-[#38bdf8]/10 text-xs sm:text-sm text-white font-light tracking-wide transition-all duration-300 group shadow-lg shadow-black/70"
+                  style={{ fontFamily: "'Montserrat', sans-serif" }}
+                >
+                  <span>{t.brahm.exploreAerospace}</span>
+                  <ArrowDownRight className="w-3.5 h-3.5 text-[#38bdf8] transition-transform duration-300 group-hover:translate-x-0.5 group-hover:translate-y-0.5" />
+                </a>
+
+                <a
+                  href="#clean-energy"
+                  className="inline-flex items-center gap-2.5 px-6 py-2.5 rounded-full border border-white/25 hover:border-[#38bdf8] bg-black/40 hover:bg-[#38bdf8]/10 text-xs sm:text-sm text-neutral-200 hover:text-white font-light tracking-wide transition-all duration-300 group shadow-lg shadow-black/70"
+                  style={{ fontFamily: "'Montserrat', sans-serif" }}
+                >
+                  <span>{t.brahm.exploreEnergy}</span>
+                  <ArrowDownRight className="w-3.5 h-3.5 text-[#38bdf8] transition-transform duration-300 group-hover:translate-x-0.5 group-hover:translate-y-0.5" />
+                </a>
+              </div>
             </div>
 
-            {/* Official BRAHM Chrome Logo Lockup */}
-            <div className="relative w-full max-w-[320px] sm:max-w-[440px] md:max-w-[540px] lg:max-w-[600px] aspect-[908/282] mb-8 sm:mb-10">
-              <div className="absolute -inset-4 bg-[#00BFFF]/10 rounded-full blur-3xl pointer-events-none" />
-              <Image
-                src="/brands/brahm/brahm_logo.png"
-                alt="BRAHM — Explore Better"
-                fill
-                priority
-                sizes="(max-width: 640px) 320px, (max-width: 1024px) 540px, 600px"
-                className="object-contain object-left drop-shadow-[0_10px_35px_rgba(0,191,255,0.22)]"
-              />
-            </div>
-
-            {/* Unified Headline */}
-            <h1
-              className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl text-white font-light leading-[1.12] tracking-tight drop-shadow-[0_2px_20px_rgba(0,0,0,0.9)] max-w-4xl"
-              style={{ fontFamily: "'Montserrat', sans-serif" }}
-            >
-              {t.brahm.heroTitle}
-            </h1>
-
-            {/* Unified Description */}
-            <p className="mt-5 sm:mt-6 text-base sm:text-lg md:text-xl text-neutral-300 font-light max-w-3xl leading-relaxed drop-shadow-[0_2px_12px_rgba(0,0,0,0.9)]">
-              {t.brahm.heroDesc}
-            </p>
-
-            {/* Quick Wing Anchor Pills */}
-            <div className="mt-8 sm:mt-10 flex flex-wrap items-center gap-3.5 sm:gap-4">
-              <a
-                href="#aerospace-defence"
-                className="inline-flex items-center gap-2.5 px-6 py-2.5 rounded-full border border-[#38bdf8]/60 hover:border-[#38bdf8] bg-black/40 hover:bg-[#38bdf8]/10 text-xs sm:text-sm text-white font-light tracking-wide transition-all duration-300 group shadow-lg shadow-black/70"
-                style={{ fontFamily: "'Montserrat', sans-serif" }}
-              >
-                <span>{t.brahm.exploreAerospace}</span>
-                <ArrowDownRight className="w-3.5 h-3.5 text-[#38bdf8] transition-transform duration-300 group-hover:translate-x-0.5 group-hover:translate-y-0.5" />
-              </a>
-
-              <a
-                href="#clean-energy"
-                className="inline-flex items-center gap-2.5 px-6 py-2.5 rounded-full border border-white/25 hover:border-[#38bdf8] bg-black/40 hover:bg-[#38bdf8]/10 text-xs sm:text-sm text-neutral-200 hover:text-white font-light tracking-wide transition-all duration-300 group shadow-lg shadow-black/70"
-                style={{ fontFamily: "'Montserrat', sans-serif" }}
-              >
-                <span>{t.brahm.exploreEnergy}</span>
-                <ArrowDownRight className="w-3.5 h-3.5 text-[#38bdf8] transition-transform duration-300 group-hover:translate-x-0.5 group-hover:translate-y-0.5" />
-              </a>
+            {/* Right Column: BRAHM Hero Video */}
+            <div className="lg:col-span-5 relative flex items-center justify-center">
+              <div className="relative w-full aspect-video rounded-3xl overflow-hidden border border-[#38bdf8]/25 bg-black/60 shadow-[0_20px_60px_rgba(0,0,0,0.9)]">
+                <div className="absolute -inset-6 bg-[#00BFFF]/10 rounded-full blur-3xl pointer-events-none" />
+                <video
+                  src="/brands/brahm/brahm_hero.mp4"
+                  autoPlay
+                  loop
+                  muted
+                  playsInline
+                  controls={false}
+                  preload="auto"
+                  disablePictureInPicture
+                  disableRemotePlayback
+                  className="w-full h-full object-cover pointer-events-none"
+                />
+              </div>
             </div>
           </div>
         </section>
