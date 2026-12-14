@@ -1,6 +1,6 @@
 "use client";
 
-import React from "react";
+import React, { useRef, useState } from "react";
 import Image from "next/image";
 import Link from "next/link";
 import Navbar from "@/components/navigation/Navbar";
@@ -14,10 +14,24 @@ import {
   Droplets,
   ArrowRight,
   ArrowDownRight,
+  Volume2,
+  VolumeX,
 } from "lucide-react";
 
 export default function BrahmClientPage() {
   const { t, languageConfig, dir } = useTranslation();
+  const videoRef = useRef<HTMLVideoElement>(null);
+  const [isMuted, setIsMuted] = useState(true);
+
+  const toggleAudio = () => {
+    if (!videoRef.current) return;
+    const nextMuted = !isMuted;
+    videoRef.current.muted = nextMuted;
+    setIsMuted(nextMuted);
+    if (!nextMuted && videoRef.current.paused) {
+      videoRef.current.play().catch(() => {});
+    }
+  };
 
   const aerospaceIcons = [
     <Orbit key="uav" className="w-6 h-6 stroke-[1.5] text-[#38bdf8]" />,
@@ -59,7 +73,7 @@ export default function BrahmClientPage() {
         <section className="pb-20 sm:pb-28 border-b border-white/10">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
             {/* Left Column: Logo, Headline, Description & Anchor Pills */}
-            <div className="lg:col-span-7">
+            <div className="lg:col-span-5">
               {/* Eyebrow */}
               <div className="flex items-center gap-2.5 mb-6 sm:mb-8">
                 <span className="w-6 h-[2px] bg-[#38bdf8] rounded-full shadow-[0_0_12px_#38bdf8]" />
@@ -119,22 +133,42 @@ export default function BrahmClientPage() {
               </div>
             </div>
 
-            {/* Right Column: BRAHM Hero Video */}
-            <div className="lg:col-span-5 relative flex items-center justify-center">
-              <div className="relative w-full aspect-video rounded-3xl overflow-hidden border border-[#38bdf8]/25 bg-black/60 shadow-[0_20px_60px_rgba(0,0,0,0.9)]">
+            {/* Right Column: BRAHM Hero Video (Larger + Audio Toggle) */}
+            <div className="lg:col-span-7 relative flex items-center justify-center">
+              <div className="relative w-full aspect-video rounded-3xl overflow-hidden border border-[#38bdf8]/30 bg-black/60 shadow-[0_20px_70px_rgba(0,0,0,0.95)]">
                 <div className="absolute -inset-6 bg-[#00BFFF]/10 rounded-full blur-3xl pointer-events-none" />
                 <video
+                  ref={videoRef}
                   src="/brands/brahm/brahm_hero.mp4"
                   autoPlay
                   loop
-                  muted
+                  muted={isMuted}
                   playsInline
                   controls={false}
                   preload="auto"
                   disablePictureInPicture
                   disableRemotePlayback
-                  className="w-full h-full object-cover pointer-events-none"
+                  onClick={toggleAudio}
+                  className="w-full h-full object-cover cursor-pointer"
                 />
+                <button
+                  type="button"
+                  onClick={toggleAudio}
+                  aria-label={isMuted ? "Unmute video" : "Mute video"}
+                  className="absolute bottom-4 right-4 z-20 inline-flex items-center gap-2 px-3.5 py-2 rounded-full bg-black/70 hover:bg-black/90 border border-white/20 hover:border-[#38bdf8]/70 text-xs text-white backdrop-blur-md transition-all cursor-pointer shadow-lg"
+                >
+                  {isMuted ? (
+                    <>
+                      <VolumeX className="w-4 h-4 text-[#38bdf8]" />
+                      <span>Sound Off</span>
+                    </>
+                  ) : (
+                    <>
+                      <Volume2 className="w-4 h-4 text-[#38bdf8]" />
+                      <span>Sound On</span>
+                    </>
+                  )}
+                </button>
               </div>
             </div>
           </div>
