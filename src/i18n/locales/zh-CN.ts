@@ -16,7 +16,7 @@ const zhCN: TranslationKeys = {
     ourTeam: "我们的团队",
     businesses: "业务体系",
     fmcg: "快消品 (FMCG)",
-    brahm: "BRAHM",
+    brahm: "BRAHMVERSE",
     brahmSub: "航空航天 • 国防 • 清洁能源",
     aerospace: "航空航天与国防",
     energy: "新能源",
@@ -47,7 +47,7 @@ const zhCN: TranslationKeys = {
         name: "航空航天与国防",
         role: "航空动力学与自主系统",
         desc: "卓越的动力学专家与国防技术资深人士，共同研发下一代航空航天核心能力。",
-        tag: "BRAHM • 国防",
+        tag: "BRAHMVERSE • 国防",
       },
       {
         name: "食品科技与健康营养",
@@ -59,7 +59,7 @@ const zhCN: TranslationKeys = {
         name: "下一代清洁能源",
         role: "氢能与钍基小堆 (SMR) • 核燃料电池",
         desc: "规划进军氢能、钍基小型模块化反应堆 (SMR) 以及核燃料电池等前沿颠覆性领域。",
-        tag: "BRAHM • 能源",
+        tag: "BRAHMVERSE • 能源",
         subItems: [
           {
             title: "氢能动力",
@@ -79,15 +79,15 @@ const zhCN: TranslationKeys = {
   },
   brahm: {
       "eyebrow": "AVINYATES 航天、国防与能源集团",
-      "companyName": "BRAHM",
+      "companyName": "BRAHMVERSE",
       "tagline": "EXPLORE BETTER · 探索更优未来",
       "heroTitle": "集航空航天、国防科技与下一代清洁能源于一体",
-      "heroDesc": "BRAHM 将 Avinyates India 的自主航空航天平台、精密国防系统、空间推进技术与下一代清洁能源架构统一整合于同一先锋企业旗下。",
+      "heroDesc": "BRAHMVERSE 将 Avinyates India 的自主航空航天平台、精密国防系统、空间推进技术与下一代清洁能源架构统一整合于同一先锋企业旗下。",
       "aerospaceSectionBadge": "核心板块 01 / 航空航天与国防系统",
       "energySectionBadge": "核心板块 02 / 下一代清洁能源",
       "exploreAerospace": "航空航天与国防",
       "exploreEnergy": "下一代清洁能源",
-      "footerCopyright": "© 2026 BRAHM — Avinyates India 旗下企业。Explore Better."
+      "footerCopyright": "© 2026 BRAHMVERSE — Avinyates India 旗下企业。Explore Better."
   },
 
   energy: {

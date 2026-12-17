@@ -3,30 +3,30 @@ import { SITE_CONFIG, SITE_URL } from "@/lib/seo-config";
 import BrahmClientPage from "./BrahmClientPage";
 
 export const metadata: Metadata = {
-  title: "BRAHM | Aerospace, Defence & Next-Generation Clean Energy",
+  title: "BRAHMVERSE | Aerospace, Defence & Next-Generation Clean Energy",
   description:
-    "BRAHM (Explore Better) is Avinyates India's unified Space, Aerospace, Defence, and Clean Energy company — pioneering autonomous aerial platforms, precision defence, space propulsion, Green Hydrogen, Thorium SMRs, and Nuclear Fuel Cells.",
+    "BRAHMVERSE (Explore Better) is Avinyates India's unified Space, Aerospace, Defence, and Clean Energy company — pioneering autonomous aerial platforms, precision defence, space propulsion, Green Hydrogen, Thorium SMRs, and Nuclear Fuel Cells.",
   alternates: {
     canonical: `${SITE_URL}/businesses/brahm`,
   },
   openGraph: {
-    title: "BRAHM — Explore Better | Aerospace, Defence & Clean Energy",
+    title: "BRAHMVERSE — Explore Better | Aerospace, Defence & Clean Energy",
     description:
-      "Uniting sovereign aerospace platforms, precision defence systems, and next-generation clean energy (Hydrogen, Thorium SMRs, Nuclear Fuel Cells) under BRAHM by Avinyates India.",
+      "Uniting sovereign aerospace platforms, precision defence systems, and next-generation clean energy (Hydrogen, Thorium SMRs, Nuclear Fuel Cells) under BRAHMVERSE by Avinyates India.",
     url: `${SITE_URL}/businesses/brahm`,
     siteName: SITE_CONFIG.name,
     images: [
       {
         url: "/brands/brahm/brahm_og.jpg",
-        width: 1024,
-        height: 576,
-        alt: "BRAHM — Explore Better | Aerospace, Defence & Energy",
+        width: 1600,
+        height: 900,
+        alt: "BRAHMVERSE — Explore Better | Aerospace, Defence & Energy",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "BRAHM — Explore Better | Avinyates Aerospace, Defence & Energy",
+    title: "BRAHMVERSE — Explore Better | Avinyates Aerospace, Defence & Energy",
     description:
       "Autonomous aerospace systems, precision defence, space propulsion, Green Hydrogen, Thorium SMRs, and Nuclear Fuel Cells.",
     images: ["/brands/brahm/brahm_og.jpg"],
@@ -53,7 +53,7 @@ export default function BrahmPage() {
       {
         "@type": "ListItem",
         position: 3,
-        name: "BRAHM (Aerospace, Defence & Energy)",
+        name: "BRAHMVERSE (Aerospace, Defence & Energy)",
         item: `${SITE_URL}/businesses/brahm`,
       },
     ],
@@ -62,17 +62,17 @@ export default function BrahmPage() {
   const orgSchema = {
     "@context": "https://schema.org",
     "@type": "Organization",
-    name: "BRAHM",
+    name: "BRAHMVERSE",
     slogan: "Explore Better",
     url: `${SITE_URL}/businesses/brahm`,
-    logo: `${SITE_URL}/brands/brahm/brahm_logo.png`,
+    logo: `${SITE_URL}/brands/brahm/brahmverse_logo.png`,
     parentOrganization: {
       "@type": "Organization",
       name: SITE_CONFIG.name,
       url: SITE_URL,
     },
     description:
-      "BRAHM unites Avinyates India's Aerospace, Defence, Space Propulsion, and Next-Generation Clean Energy (Green Hydrogen, Thorium SMRs, Nuclear Fuel Cells) initiatives.",
+      "BRAHMVERSE unites Avinyates India's Aerospace, Defence, Space Propulsion, and Next-Generation Clean Energy (Green Hydrogen, Thorium SMRs, Nuclear Fuel Cells) initiatives.",
   };
 
   return (

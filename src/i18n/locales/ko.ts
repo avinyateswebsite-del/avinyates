@@ -16,7 +16,7 @@ const ko: TranslationKeys = {
     ourTeam: "팀 소개",
     businesses: "사업 분야",
     fmcg: "FMCG (식품·소비재)",
-    brahm: "BRAHM",
+    brahm: "BRAHMVERSE",
     brahmSub: "항공우주 • 방위 • 에너지",
     aerospace: "항공우주 및 방위산업",
     energy: "에너지",
@@ -47,7 +47,7 @@ const ko: TranslationKeys = {
         name: "항공우주 및 방위산업",
         role: "항공역학 및 자율 제어 시스템",
         desc: "차세대 항공우주 역량을 선도하는 추진 엔지니어와 방위 기술 전문가 그룹.",
-        tag: "BRAHM • 방위산업",
+        tag: "BRAHMVERSE • 방위산업",
       },
       {
         name: "식품 혁명 및 영양 과학",
@@ -59,7 +59,7 @@ const ko: TranslationKeys = {
         name: "차세대 에너지",
         role: "수소 & 토륨 SMR • 원자력 연료전지",
         desc: "수소, 토륨 기반 소형 모듈 원자로(SMR) 및 원자력 연료전지 혁신 분야 진출 계획.",
-        tag: "BRAHM • 에너지",
+        tag: "BRAHMVERSE • 에너지",
         subItems: [
           {
             title: "수소 에너지",
@@ -79,15 +79,15 @@ const ko: TranslationKeys = {
   },
   brahm: {
       "eyebrow": "AVINYATES 우주, 방위 및 차세대 에너지",
-      "companyName": "BRAHM",
+      "companyName": "BRAHMVERSE",
       "tagline": "EXPLORE BETTER — 더 나은 탐험",
       "heroTitle": "항공우주, 방위 및 차세대 청정 에너지의 통합",
-      "heroDesc": "BRAHM은 Avinyates India의 자율 항공우주 플랫폼, 정밀 방위 시스템, 우주 추진 기술 및 차세대 청정 에너지 아키텍처를 하나로 통합한 첨단 기업입니다.",
+      "heroDesc": "BRAHMVERSE은 Avinyates India의 자율 항공우주 플랫폼, 정밀 방위 시스템, 우주 추진 기술 및 차세대 청정 에너지 아키텍처를 하나로 통합한 첨단 기업입니다.",
       "aerospaceSectionBadge": "부문 01 / 항공우주 및 방위 시스템",
       "energySectionBadge": "부문 02 / 차세대 청정 에너지",
       "exploreAerospace": "항공우주 & 방위",
       "exploreEnergy": "차세대 에너지",
-      "footerCopyright": "© 2026 BRAHM — An Avinyates India Enterprise. Explore Better."
+      "footerCopyright": "© 2026 BRAHMVERSE — An Avinyates India Enterprise. Explore Better."
   },
 
   energy: {

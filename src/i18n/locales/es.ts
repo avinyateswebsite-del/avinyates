@@ -16,7 +16,7 @@ const es: TranslationKeys = {
     ourTeam: "Nuestro Equipo",
     businesses: "Negocios",
     fmcg: "FMCG (Alimentos)",
-    brahm: "BRAHM",
+    brahm: "BRAHMVERSE",
     brahmSub: "Aeroespacial • Defensa • Energía",
     aerospace: "AEROESPACIAL Y DEFENSA",
     energy: "ENERGÍA",
@@ -47,7 +47,7 @@ const es: TranslationKeys = {
         name: "Aeroespacial y Defensa de Vanguardia",
         role: "Aeronáutica y Sistemas Autónomos",
         desc: "Distinguidos ingenieros de propulsión y veteranos de tecnología de defensa pioneros en capacidades aeroespaciales avanzadas.",
-        tag: "BRAHM • DEFENSA",
+        tag: "BRAHMVERSE • DEFENSA",
       },
       {
         name: "Revolución Alimentaria y Nutrición",
@@ -59,7 +59,7 @@ const es: TranslationKeys = {
         name: "Energía de Próxima Generación",
         role: "Hidrógeno y SMR de Torio • Pilas de Combustible Nuclear",
         desc: "Planes para incursionar en el hidrógeno verde, reactores modulares pequeños (SMR) basados en torio y pilas de combustible nucleares.",
-        tag: "BRAHM • ENERGÍA",
+        tag: "BRAHMVERSE • ENERGÍA",
         subItems: [
           {
             title: "Energía de Hidrógeno",
@@ -79,15 +79,15 @@ const es: TranslationKeys = {
   },
   brahm: {
       "eyebrow": "AVINYATES ESPACIO, DEFENSA Y ENERGÍA",
-      "companyName": "BRAHM",
+      "companyName": "BRAHMVERSE",
       "tagline": "EXPLORE BETTER",
       "heroTitle": "Aeroespacial, Defensa y Energía Limpia Unificados",
-      "heroDesc": "BRAHM une las plataformas aeroespaciales autónomas, los sistemas de defensa de precisión y las arquitecturas de energía limpia de próxima generación de Avinyates India bajo una sola empresa.",
+      "heroDesc": "BRAHMVERSE une las plataformas aeroespaciales autónomas, los sistemas de defensa de precisión y las arquitecturas de energía limpia de próxima generación de Avinyates India bajo una sola empresa.",
       "aerospaceSectionBadge": "DIVISIÓN 01 / AEROESPACIAL, ESPACIO Y DEFENSA",
       "energySectionBadge": "DIVISIÓN 02 / ENERGÍA LIMPIA DE PRÓXIMA GENERACIÓN",
       "exploreAerospace": "Aeroespacial y Defensa",
       "exploreEnergy": "Energía Limpia",
-      "footerCopyright": "© 2026 BRAHM — Una empresa de Avinyates India. Explore Better."
+      "footerCopyright": "© 2026 BRAHMVERSE — Una empresa de Avinyates India. Explore Better."
   },
 
   energy: {

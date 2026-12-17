@@ -105,7 +105,7 @@ export default function ContactClientPage() {
 
             <p className="mt-5 text-base sm:text-lg text-neutral-300 font-light leading-relaxed max-w-2xl drop-shadow-[0_2px_10px_rgba(0,0,0,0.85)]">
               Partner with Avinyates India. Whether inquiring about our FMCG brands (Gulpit &amp; Snackys) or{" "}
-              <span className="text-white font-normal">BRAHM</span> (our unified Aerospace, Defence &amp; Clean Energy company), our leadership is ready to collaborate.
+              <span className="text-white font-normal">BRAHMVERSE</span> (our unified Aerospace, Defence &amp; Clean Energy company), our leadership is ready to collaborate.
             </p>
           </div>
 
@@ -291,7 +291,7 @@ export default function ContactClientPage() {
                           <option value="General Inquiry" className="bg-neutral-900 text-white">General Inquiry</option>
                           <option value="FMCG - Gulpit Spreads" className="bg-neutral-900 text-white">FMCG: Gulpit Fruit Spreads &amp; Dips</option>
                           <option value="FMCG - Snackys Chips" className="bg-neutral-900 text-white">FMCG: Snackys Vacuum Cooked Chips</option>
-                          <option value="BRAHM - Aerospace, Defence & Energy" className="bg-neutral-900 text-white">BRAHM: Aerospace, Defence &amp; Clean Energy</option>
+                          <option value="BRAHMVERSE - Aerospace, Defence & Energy" className="bg-neutral-900 text-white">BRAHMVERSE: Aerospace, Defence &amp; Clean Energy</option>
                           <option value="Careers & Talent" className="bg-neutral-900 text-white">Careers &amp; Talent</option>
                           <option value="Press & Media" className="bg-neutral-900 text-white">Press &amp; Media</option>
                         </select>
