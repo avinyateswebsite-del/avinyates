@@ -97,9 +97,9 @@ export default function ContactClientPage() {
               className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl text-white font-light leading-[1.08] tracking-tight drop-shadow-[0_2px_20px_rgba(0,0,0,0.9)]"
               style={{ fontFamily: "'Montserrat', sans-serif" }}
             >
-              Get in{" "}
+              Global{" "}
               <span className="text-[#38bdf8] font-normal drop-shadow-[0_0_35px_rgba(56,189,248,0.5)]">
-                Touch
+                Connections
               </span>
             </h1>
 
@@ -152,10 +152,10 @@ export default function ContactClientPage() {
                     <div>
                       <span className="text-[11px] uppercase tracking-wider text-neutral-400 block font-mono">Corporate Line</span>
                       <a
-                        href="tel:+919961947458"
+                        href="tel:+971509761458"
                         className="text-neutral-200 hover:text-[#00BFFF] transition-colors font-light text-base"
                       >
-                        +91 99619 47458
+                        +971 509761458
                       </a>
                     </div>
                   </div>
@@ -163,13 +163,13 @@ export default function ContactClientPage() {
                   {/* WhatsApp Direct Action Button */}
                   <div className="pt-2">
                     <a
-                      href="https://wa.me/919961947458?text=Hello%20Avinyates%20India%2C%20I%20would%20like%20to%20connect."
+                      href="https://wa.me/971509761458?text=Hello%20Avinyates%20India%2C%20I%20would%20like%20to%20connect."
                       target="_blank"
                       rel="noopener noreferrer"
                       className="inline-flex items-center justify-center gap-2.5 w-full px-5 py-3 rounded-xl bg-[#25D366]/15 hover:bg-[#25D366]/25 border border-[#25D366]/40 text-[#25D366] hover:text-white font-medium text-sm transition-all duration-300 shadow-[0_0_20px_rgba(37,211,102,0.15)] hover:shadow-[0_0_25px_rgba(37,211,102,0.35)] cursor-pointer"
                     >
                       <MessageCircle className="w-4 h-4 text-[#25D366]" />
-                      <span>Chat on WhatsApp (+91 99619 47458)</span>
+                      <span>Chat on WhatsApp (+971 509761458)</span>
                     </a>
                   </div>
 
@@ -345,6 +345,82 @@ export default function ContactClientPage() {
               </div>
             </div>
           </div>
+          {/* OUR OFFICES SECTION */}
+          <section className="mt-16 sm:mt-20 pt-10 border-t border-white/15">
+            <div className="flex items-center gap-2.5 mb-8">
+              <span className="w-5 h-[2px] bg-[#00BFFF] rounded-full shadow-[0_0_10px_#00BFFF]" />
+              <span
+                className="text-xs sm:text-sm tracking-[0.28em] text-neutral-200 uppercase font-medium"
+                style={{ fontFamily: "'Montserrat', sans-serif" }}
+              >
+                OUR OFFICES
+              </span>
+            </div>
+
+            <div className="grid grid-cols-1 md:grid-cols-3 gap-8 md:gap-0">
+              {/* Office 1: Coimbatore */}
+              <div className="flex items-start gap-3.5 md:pr-8">
+                <MapPin className="w-5 h-5 text-[#00BFFF] shrink-0 mt-1" />
+                <div>
+                  <h3
+                    className="text-xl sm:text-2xl font-medium text-white mb-1"
+                    style={{ fontFamily: "'Montserrat', sans-serif" }}
+                  >
+                    Coimbatore
+                  </h3>
+                  <p className="text-sm font-medium text-[#00BFFF] mb-1.5">
+                    Avinyates India Pvt Ltd
+                  </p>
+                  <p className="text-xs sm:text-sm text-neutral-300 font-light leading-relaxed">
+                    No. 65, 6th Street, Tatabad,<br />
+                    Coimbatore South, Coimbatore,<br />
+                    Tamil Nadu 641012, India
+                  </p>
+                </div>
+              </div>
+
+              {/* Office 2: Palakkad */}
+              <div className="flex items-start gap-3.5 md:px-8 md:border-l md:border-white/15">
+                <MapPin className="w-5 h-5 text-[#00BFFF] shrink-0 mt-1" />
+                <div>
+                  <h3
+                    className="text-xl sm:text-2xl font-medium text-white mb-1"
+                    style={{ fontFamily: "'Montserrat', sans-serif" }}
+                  >
+                    Palakkad
+                  </h3>
+                  <p className="text-sm font-medium text-[#00BFFF] mb-1.5">
+                    Avinyates India
+                  </p>
+                  <p className="text-xs sm:text-sm text-neutral-300 font-light leading-relaxed">
+                    Kongad, Palakkad,<br />
+                    Kerala, India
+                  </p>
+                </div>
+              </div>
+
+              {/* Office 3: United Arab Emirates */}
+              <div className="flex items-start gap-3.5 md:pl-8 md:border-l md:border-white/15">
+                <MapPin className="w-5 h-5 text-[#00BFFF] shrink-0 mt-1" />
+                <div>
+                  <h3
+                    className="text-xl sm:text-2xl font-medium text-white mb-1"
+                    style={{ fontFamily: "'Montserrat', sans-serif" }}
+                  >
+                    United Arab Emirates
+                  </h3>
+                  <p className="text-sm font-medium text-[#00BFFF] mb-1.5">
+                    Avinyates Global Venture FZ LLC
+                  </p>
+                  <p className="text-xs sm:text-sm text-neutral-300 font-light leading-relaxed">
+                    RAKEZ Free Zone,<br />
+                    Ras Al Khaimah,<br />
+                    United Arab Emirates
+                  </p>
+                </div>
+              </div>
+            </div>
+          </section>
         </div>
       </main>
     </div>

@@ -3,14 +3,14 @@ import { SITE_CONFIG, SITE_URL } from "@/lib/seo-config";
 import ContactClientPage from "./ContactClientPage";
 
 export const metadata: Metadata = {
-  title: "Contact Us | Avinyates India",
+  title: "Global Connections | Avinyates India",
   description:
     "Get in touch with Avinyates India. Connect with our executive leadership, FMCG distribution teams (Gulpit & Snackys), or BRAHMVERSE (Aerospace, Defence & Clean Energy).",
   alternates: {
     canonical: `${SITE_URL}/contact`,
   },
   openGraph: {
-    title: "Contact Us | Avinyates India - Inspiring Innovation",
+    title: "Global Connections | Avinyates India - Inspiring Innovation",
     description:
       "Partner with Avinyates India. Direct corporate contact channels for FMCG and BRAHMVERSE (Aerospace, Defence & Clean Energy).",
     url: `${SITE_URL}/contact`,
@@ -26,7 +26,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Contact Us | Avinyates India",
+    title: "Global Connections | Avinyates India",
     description: "Get in touch with Avinyates India executive leadership and business divisions.",
     images: ["/brand_logo_full.png"],
   },
