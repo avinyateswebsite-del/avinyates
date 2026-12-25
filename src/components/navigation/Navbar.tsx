@@ -165,7 +165,22 @@ export default function Navbar({ currentPath = "/" }: NavbarProps) {
           )}
         </div>
 
-        {/* 3. Get in Touch Link */}
+        {/* 3. Global Footprint Link */}
+        <Link
+          href="/global-footprint"
+          className={`transition-colors duration-200 tracking-wide whitespace-nowrap py-2 relative ${
+            currentPath === "/global-footprint"
+              ? "text-white font-medium"
+              : "text-neutral-200 hover:text-white"
+          }`}
+        >
+          Global Footprint
+          {currentPath === "/global-footprint" && (
+            <span className="absolute left-0 right-0 bottom-0.5 h-[2px] bg-[#00BFFF] rounded-full shadow-[0_0_8px_#00BFFF]" />
+          )}
+        </Link>
+
+        {/* 4. Get in Touch Link */}
         <Link
           href="/contact"
           className="text-neutral-200 hover:text-white transition-colors duration-200 tracking-wide whitespace-nowrap py-2"
@@ -302,6 +317,14 @@ export default function Navbar({ currentPath = "/" }: NavbarProps) {
                 <span className="text-[11px] text-neutral-400 font-light">{t.nav.brahmSub}</span>
               </Link>
             </div>
+
+            <Link
+              href="/global-footprint"
+              onClick={() => setMobileMenuOpen(false)}
+              className="text-neutral-200 hover:text-cyan-400 py-2 border-b border-white/10"
+            >
+              Global Footprint
+            </Link>
 
             <Link
               href="/contact"

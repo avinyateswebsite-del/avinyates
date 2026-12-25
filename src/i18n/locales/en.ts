@@ -7,7 +7,7 @@ const en = {
     scroll: "SCROLL",
     ourMission: "OUR MISSION",
     allRightsReserved: "All rights reserved.",
-    getInTouch: "Global Connections",
+    getInTouch: "Get in Touch",
     returnHome: "Return to Home",
   },
   nav: {
