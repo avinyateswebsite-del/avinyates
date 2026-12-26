@@ -331,13 +331,17 @@ export default function GulpitPage() {
               </span>
             </div>
 
-            {/* Tagline */}
-            <p
-              className="text-sm sm:text-base text-[#00BFFF] font-normal tracking-wide mb-4"
-              style={{ fontFamily: "'Montserrat', sans-serif" }}
-            >
-              {t.gulpit.tagline}
-            </p>
+            {/* Official GULPIT® Logo */}
+            <div className="relative w-44 sm:w-52 md:w-60 aspect-[1645/548] mb-5">
+              <Image
+                src="/brands/gulpit/gulpit_logo.png"
+                alt="GULPIT® — Spread Happiness"
+                fill
+                priority
+                sizes="(max-width: 640px) 176px, 240px"
+                className="object-contain object-left drop-shadow-[0_4px_16px_rgba(0,0,0,0.95)]"
+              />
+            </div>
 
             {/* Main Headline */}
             <h1
@@ -808,29 +812,15 @@ export default function GulpitPage() {
       {/* FOOTER: Matching Exact Design in Template */}
       <footer className="relative z-10 w-full py-10 px-6 sm:px-10 md:px-12 lg:px-16 xl:px-20 border-t border-white/10 max-w-[1580px] mx-auto flex flex-col md:flex-row items-center justify-between text-xs text-neutral-400 gap-6">
         {/* Brand Emblem + Typography Lockup */}
-        <Link href="/" className="flex items-center gap-3.5 select-none group">
-          <div className="relative w-12 h-7 shrink-0">
+        <Link href="/" className="flex items-center select-none group">
+          <div className="relative w-40 sm:w-48 aspect-[1789/367] shrink-0">
             <Image
-              src="/chrome_emblem.png"
-              alt="Avinyates Emblem"
+              src="/avinyates_logo_new.png"
+              alt="AVINYATES® INDIA — Inspiring Innovation"
               fill
-              sizes="48px"
+              sizes="192px"
               className="object-contain object-left"
             />
-          </div>
-          <div className="flex flex-col">
-            <span
-              className="text-white text-sm font-semibold tracking-[0.16em] uppercase leading-none"
-              style={{ fontFamily: "'Montserrat', sans-serif" }}
-            >
-              AVINYATES INDIA
-            </span>
-            <span
-              className="text-neutral-400 text-[9px] font-normal tracking-[0.24em] leading-none mt-1"
-              style={{ fontFamily: "'Montserrat', sans-serif" }}
-            >
-              Inspiring Innovation
-            </span>
           </div>
         </Link>
 

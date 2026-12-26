@@ -45,7 +45,7 @@ export function generateOrganizationSchema() {
       },
       {
         "@type": "Organization",
-        name: "BRAHMVERSE",
+        name: "BRAHMANTIC",
         slogan: "Explore Better",
         description:
           "Unified Aerospace, Precision Defence, Space Propulsion, and Next-Generation Clean Energy (Green Hydrogen, Thorium SMRs, and Nuclear Fuel Cells).",

@@ -103,19 +103,15 @@ export default function FMCGPage() {
                 {t.gulpit.eyebrow}
               </span>
 
-              <h2
-                className="text-3xl sm:text-4xl lg:text-5xl font-bold text-white tracking-wide uppercase drop-shadow-[0_2px_15px_rgba(0,0,0,0.9)]"
-                style={{ fontFamily: "'Montserrat', sans-serif" }}
-              >
-                {t.fmcg.gulpitTitle}
-              </h2>
-
-              <p
-                className="text-sm sm:text-base text-[#00BFFF] font-normal tracking-wide mt-2 mb-4"
-                style={{ fontFamily: "'Montserrat', sans-serif" }}
-              >
-                {t.fmcg.gulpitSubtitle}
-              </p>
+              <div className="relative w-40 sm:w-48 aspect-[1645/548] mb-3">
+                <Image
+                  src="/brands/gulpit/gulpit_logo.png"
+                  alt="GULPIT® — Spread Happiness"
+                  fill
+                  sizes="(max-width: 640px) 160px, 192px"
+                  className="object-contain object-left drop-shadow-[0_2px_15px_rgba(0,0,0,0.9)]"
+                />
+              </div>
 
               <p className="text-xs sm:text-sm text-neutral-300 font-light leading-relaxed mb-6 drop-shadow-[0_1px_8px_rgba(0,0,0,0.9)]">
                 {t.fmcg.gulpitDesc}
@@ -177,19 +173,15 @@ export default function FMCGPage() {
                 {t.snackys.eyebrow}
               </span>
 
-              <h2
-                className="text-3xl sm:text-4xl lg:text-5xl font-bold text-white tracking-wide uppercase drop-shadow-[0_2px_15px_rgba(0,0,0,0.9)]"
-                style={{ fontFamily: "'Montserrat', sans-serif" }}
-              >
-                {t.fmcg.snackysTitle}
-              </h2>
-
-              <p
-                className="text-sm sm:text-base text-[#00BFFF] font-normal tracking-wide mt-2 mb-4"
-                style={{ fontFamily: "'Montserrat', sans-serif" }}
-              >
-                {t.fmcg.snackysSubtitle}
-              </p>
+              <div className="relative w-40 sm:w-48 aspect-[1409/535] mb-3">
+                <Image
+                  src="/brands/snackys/snackys_logo.png"
+                  alt="Snackys® — Its yummy"
+                  fill
+                  sizes="(max-width: 640px) 160px, 192px"
+                  className="object-contain object-left drop-shadow-[0_2px_15px_rgba(0,0,0,0.9)]"
+                />
+              </div>
 
               <p className="text-xs sm:text-sm text-neutral-300 font-light leading-relaxed mb-6 drop-shadow-[0_1px_8px_rgba(0,0,0,0.9)]">
                 {t.fmcg.snackysDesc}
@@ -467,29 +459,15 @@ export default function FMCGPage() {
       {/* FOOTER */}
       <footer className="relative z-10 w-full py-10 px-6 sm:px-10 md:px-12 lg:px-16 xl:px-20 border-t border-white/10 max-w-[1680px] mx-auto flex flex-col md:flex-row items-center justify-between text-xs text-neutral-400 gap-6">
         {/* Brand Emblem + Typography Lockup */}
-        <Link href="/" className="flex items-center gap-3.5 select-none group">
-          <div className="relative w-12 h-7 shrink-0">
+        <Link href="/" className="flex items-center select-none group">
+          <div className="relative w-40 sm:w-48 aspect-[1789/367] shrink-0">
             <Image
-              src="/chrome_emblem.png"
-              alt="Avinyates Emblem"
+              src="/avinyates_logo_new.png"
+              alt="AVINYATES® INDIA — Inspiring Innovation"
               fill
-              sizes="48px"
+              sizes="192px"
               className="object-contain object-left"
             />
-          </div>
-          <div className="flex flex-col">
-            <span
-              className="text-white text-sm font-semibold tracking-[0.16em] uppercase leading-none"
-              style={{ fontFamily: "'Montserrat', sans-serif" }}
-            >
-              {t.common.brandName}
-            </span>
-            <span
-              className="text-neutral-400 text-[9px] font-normal tracking-[0.24em] leading-none mt-1"
-              style={{ fontFamily: "'Montserrat', sans-serif" }}
-            >
-              {t.common.tagline}
-            </span>
           </div>
         </Link>
 

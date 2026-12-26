@@ -85,15 +85,15 @@ export default function BrahmClientPage() {
                 </span>
               </div>
 
-              {/* Official BRAHMVERSE Chrome Logo Lockup */}
-              <div className="relative w-full max-w-[340px] sm:max-w-[480px] md:max-w-[560px] aspect-[1391/283] mb-8 sm:mb-10">
+              {/* Official BRAHMANTIC® Chrome Logo Lockup */}
+              <div className="relative w-full max-w-[340px] sm:max-w-[480px] md:max-w-[580px] aspect-[1830/399] mb-8 sm:mb-10">
                 <div className="absolute -inset-4 bg-[#00BFFF]/10 rounded-full blur-3xl pointer-events-none" />
                 <Image
-                  src="/brands/brahm/brahmverse_logo.png"
-                  alt="BRAHMVERSE — Explore Better"
+                  src="/brands/brahm/brahmantic_logo.png"
+                  alt="BRAHMANTIC® — Explore Better"
                   fill
                   priority
-                  sizes="(max-width: 640px) 340px, (max-width: 1024px) 480px, 560px"
+                  sizes="(max-width: 640px) 340px, (max-width: 1024px) 480px, 580px"
                   className="object-contain object-left drop-shadow-[0_10px_35px_rgba(0,191,255,0.22)]"
                 />
               </div>

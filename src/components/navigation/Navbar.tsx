@@ -55,38 +55,21 @@ export default function Navbar({ currentPath = "/" }: NavbarProps) {
 
   return (
     <header className="fixed top-0 left-0 right-0 z-50 w-full px-6 sm:px-10 md:px-14 lg:px-18 xl:px-20 pt-6 sm:pt-7 md:pt-9 lg:pt-10 flex items-center justify-between pointer-events-auto bg-transparent transition-all">
-      {/* Brand Logo Lockup: Chrome Emblem + Scaled Montserrat Typography */}
+      {/* Brand Logo Lockup: Official AVINYATES INDIA® Chrome Logo */}
       <Link
         href="/"
-        className="flex items-center gap-3 sm:gap-4 md:gap-5 select-none group transition-transform duration-300 hover:scale-[1.02]"
+        className="flex items-center select-none group transition-transform duration-300 hover:scale-[1.02]"
         aria-label="AVINYATES INDIA"
       >
-        {/* 3D Chrome Infinity Emblem (A + Infinity + i) */}
-        <div className="relative w-14 sm:w-18 md:w-24 lg:w-28 xl:w-32 h-8 sm:h-10 md:h-12 lg:h-14 xl:h-16 shrink-0">
+        <div className="relative w-44 sm:w-56 md:w-64 lg:w-72 xl:w-80 aspect-[1789/367] shrink-0">
           <Image
-            src="/chrome_emblem.png"
-            alt="Avinyates Emblem"
+            src="/avinyates_logo_new.png"
+            alt="AVINYATES® INDIA — Inspiring Innovation"
             fill
             priority
-            sizes="(max-width: 640px) 72px, (max-width: 1024px) 112px, 128px"
+            sizes="(max-width: 640px) 176px, (max-width: 1024px) 256px, 320px"
             className="object-contain object-left drop-shadow-[0_4px_16px_rgba(0,0,0,0.95)]"
           />
-        </div>
-
-        {/* Typography Lockup */}
-        <div className="flex flex-col items-center">
-          <span
-            className="text-white text-sm sm:text-base md:text-xl lg:text-[23px] xl:text-[26px] font-semibold tracking-[0.16em] uppercase leading-none whitespace-nowrap drop-shadow-[0_2px_12px_rgba(0,0,0,0.95)]"
-            style={{ fontFamily: "'Montserrat', sans-serif" }}
-          >
-            {t.common.brandName}
-          </span>
-          <span
-            className="text-neutral-400 text-[8.5px] sm:text-[10px] md:text-xs lg:text-[13px] xl:text-[14.5px] font-normal tracking-[0.26em] leading-none mt-1 sm:mt-1.5 md:mt-2 text-center whitespace-nowrap drop-shadow-[0_1px_8px_rgba(0,0,0,0.95)]"
-            style={{ fontFamily: "'Montserrat', sans-serif" }}
-          >
-            {t.common.tagline}
-          </span>
         </div>
       </Link>
 

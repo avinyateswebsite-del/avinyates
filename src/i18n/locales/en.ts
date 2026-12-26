@@ -14,7 +14,7 @@ const en = {
     ourTeam: "Our Team",
     businesses: "Businesses",
     fmcg: "FMCG",
-    brahm: "BRAHMVERSE",
+    brahm: "BRAHMANTIC",
     brahmSub: "Aerospace • Defence • Energy",
     aerospace: "AEROSPACE & DEFENCE",
     energy: "ENERGY",
@@ -45,7 +45,7 @@ const en = {
         name: "Frontier Aerospace & Defence",
         role: "Aeronautics & Autonomous Systems",
         desc: "Distinguished propulsion engineers and defense technology veterans pioneering next-generation aerospace capabilities.",
-        tag: "BRAHMVERSE • DEFENCE",
+        tag: "BRAHMANTIC • DEFENCE",
       },
       {
         name: "Food Revolution & Nutrition",
@@ -57,7 +57,7 @@ const en = {
         name: "Next-Generation Energy",
         role: "Hydrogen & Thorium SMRs • Nuclear Fuel Cells",
         desc: "Planning to enter hydrogen, Thorium-based Small Medium Reactors (SMRs), and nuclear fuel cell innovation in the future.",
-        tag: "BRAHMVERSE • ENERGY",
+        tag: "BRAHMANTIC • ENERGY",
         subItems: [
           {
             title: "Hydrogen Energy",
@@ -77,15 +77,15 @@ const en = {
   },
   brahm: {
       "eyebrow": "AVINYATES SPACE, DEFENCE & ENERGY",
-      "companyName": "BRAHMVERSE",
+      "companyName": "BRAHMANTIC",
       "tagline": "EXPLORE BETTER",
       "heroTitle": "Unified Aerospace, Defence & Clean Energy",
-      "heroDesc": "BRAHMVERSE unites Avinyates India's sovereign aerospace platforms, precision defence systems, space propulsion, and next-generation clean energy architectures under one frontier enterprise.",
+      "heroDesc": "BRAHMANTIC unites Avinyates India's sovereign aerospace platforms, precision defence systems, space propulsion, and next-generation clean energy architectures under one frontier enterprise.",
       "aerospaceSectionBadge": "WING 01 / AEROSPACE, SPACE & DEFENCE",
       "energySectionBadge": "WING 02 / NEXT-GENERATION CLEAN ENERGY",
       "exploreAerospace": "Aerospace & Defence",
       "exploreEnergy": "Next-Gen Energy",
-      "footerCopyright": "© 2026 BRAHMVERSE — An Avinyates India Enterprise. Explore Better."
+      "footerCopyright": "© 2026 BRAHMANTIC — An Avinyates India Enterprise. Explore Better."
   },
 
   energy: {
