@@ -54,7 +54,7 @@ export default function Navbar({ currentPath = "/" }: NavbarProps) {
   };
 
   return (
-    <header className="fixed top-0 left-0 right-0 z-50 w-full px-6 sm:px-10 md:px-14 lg:px-18 xl:px-20 pt-6 sm:pt-7 md:pt-9 lg:pt-10 flex items-center justify-between pointer-events-auto bg-transparent transition-all">
+    <header className="fixed top-0 left-0 right-0 z-50 w-full px-6 sm:px-10 md:px-14 lg:px-18 xl:px-20 py-4 sm:py-5 md:py-5 lg:py-6 flex items-center justify-between pointer-events-auto bg-black/65 backdrop-blur-xl border-b border-white/10 shadow-[0_8px_32px_rgba(0,0,0,0.65)] transition-all">
       {/* Brand Logo Lockup: Official AVINYATES INDIA® Chrome Logo */}
       <Link
         href="/"
