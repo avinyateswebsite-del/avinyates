@@ -16,6 +16,7 @@ import {
   ArrowDownRight,
   Volume2,
   VolumeX,
+  ExternalLink,
 } from "lucide-react";
 
 export default function BrahmClientPage() {
@@ -113,6 +114,17 @@ export default function BrahmClientPage() {
 
               {/* Quick Wing Anchor Pills */}
               <div className="mt-8 sm:mt-10 flex flex-wrap items-center gap-3.5 sm:gap-4">
+                <a
+                  href="https://www.brahmantic.com"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-2.5 px-6 py-2.5 rounded-full border border-[#38bdf8] bg-[#38bdf8]/15 hover:bg-[#38bdf8]/25 text-xs sm:text-sm text-white font-medium tracking-wide transition-all duration-300 group shadow-[0_0_20px_rgba(56,189,248,0.25)]"
+                  style={{ fontFamily: "'Montserrat', sans-serif" }}
+                >
+                  <span>Visit brahmantic.com</span>
+                  <ExternalLink className="w-3.5 h-3.5 text-[#38bdf8] transition-transform duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
+                </a>
+
                 <a
                   href="#aerospace-defence"
                   className="inline-flex items-center gap-2.5 px-6 py-2.5 rounded-full border border-[#38bdf8]/60 hover:border-[#38bdf8] bg-black/40 hover:bg-[#38bdf8]/10 text-xs sm:text-sm text-white font-light tracking-wide transition-all duration-300 group shadow-lg shadow-black/70"
