@@ -54,7 +54,8 @@ export default function Navbar({ currentPath = "/" }: NavbarProps) {
   };
 
   return (
-    <header className="fixed top-0 left-0 right-0 z-50 w-full px-6 sm:px-10 md:px-14 lg:px-18 xl:px-20 py-4 sm:py-5 md:py-5 lg:py-6 flex items-center justify-between pointer-events-auto bg-black/65 backdrop-blur-xl border-b border-white/10 shadow-[0_8px_32px_rgba(0,0,0,0.65)] transition-all">
+    <>
+      <header className="fixed top-0 left-0 right-0 z-50 w-full px-6 sm:px-10 md:px-14 lg:px-18 xl:px-20 py-4 sm:py-5 md:py-5 lg:py-6 flex items-center justify-between pointer-events-auto bg-black/65 backdrop-blur-xl border-b border-white/10 shadow-[0_8px_32px_rgba(0,0,0,0.65)] transition-all">
       {/* Brand Logo Lockup: Official AVINYATES INDIA® Chrome Logo */}
       <Link
         href="/"
@@ -260,10 +261,11 @@ export default function Navbar({ currentPath = "/" }: NavbarProps) {
           </div>
         </button>
       </div>
+      </header>
 
-      {/* Mobile Menu Overlay */}
+      {/* Mobile Menu Overlay (rendered outside <header> so backdrop-blur doesn't trap fixed positioning) */}
       {mobileMenuOpen && (
-        <div className="fixed inset-0 top-[70px] bg-black/95 backdrop-blur-xl z-40 flex flex-col px-6 py-8 md:hidden animate-in fade-in duration-200">
+        <div className="fixed inset-0 top-[68px] bg-black/95 backdrop-blur-2xl z-40 flex flex-col px-6 py-8 md:hidden overflow-y-auto animate-in fade-in duration-200">
           <div className="flex flex-col gap-4 text-base font-light tracking-wider">
             <Link
               href="/"
@@ -392,6 +394,6 @@ export default function Navbar({ currentPath = "/" }: NavbarProps) {
           </div>
         </div>
       )}
-    </header>
+    </>
   );
 }
