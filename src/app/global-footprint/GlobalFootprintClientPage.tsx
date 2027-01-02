@@ -32,11 +32,12 @@ export default function GlobalFootprintClientPage() {
     },
     {
       city: "United Arab Emirates",
-      entity: "Avinyates Global Venture FZ LLC",
+      entity: "Avinyates Global Ventures FZ-LLC",
       lines: [
-        "RAKEZ Free Zone,",
-        "Ras Al Khaimah,",
-        "United Arab Emirates",
+        "VUNE3303",
+        "Compass building - Al Hulaila,",
+        "Al Hulaila Industrial Zone-FZ,",
+        "Ras Al Khaimah, United Arab Emirates",
       ],
       email: "Vineeth@avinyates.com",
       phone: "+971 509761458",
