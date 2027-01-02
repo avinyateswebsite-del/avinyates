@@ -190,7 +190,7 @@ const en = {
     },
     eyebrow: "AVINYATES FMCG",
     tagline: "Inspiring Healthy Living",
-    title: "Clean Food Revolution",
+    title: "Healthy Food Revolution",
     subtitle: "100% preservative-free, zero chemicals, zero added sugar.",
     gulpitTitle: "Gulpit",
     gulpitSubtitle: "Bold Flavours, Clean Promise.",

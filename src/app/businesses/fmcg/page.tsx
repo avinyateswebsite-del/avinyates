@@ -3,14 +3,14 @@ import { SITE_CONFIG, SITE_URL } from "@/lib/seo-config";
 import FMCGClientPage from "./FMCGClientPage";
 
 export const metadata: Metadata = {
-  title: "FMCG Division | Pure, Natural & Clean Food Revolution",
+  title: "FMCG Division | Pure, Natural & Healthy Food Revolution",
   description:
     "Avinyates FMCG division pioneers clean-label food revolutions with breakthrough brands Gulpit and Snackys — 100% free from harmful chemicals and artificial preservatives.",
   alternates: {
     canonical: `${SITE_URL}/businesses/fmcg`,
   },
   openGraph: {
-    title: "Avinyates FMCG | Clean Food Revolution",
+    title: "Avinyates FMCG | Healthy Food Revolution",
     description:
       "Transforming everyday nutrition through real fruit spreads, savoury dips, and gourmet vacuum-cooked chips.",
     url: `${SITE_URL}/businesses/fmcg`,
@@ -26,7 +26,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Avinyates FMCG Division | Clean Food Revolution",
+    title: "Avinyates FMCG Division | Healthy Food Revolution",
     description: "Pure, natural, and uncompromising nutrition through Gulpit & Snackys.",
     images: ["/brands/gulpit/tropical_pina_colada.png"],
   },
