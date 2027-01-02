@@ -292,6 +292,254 @@ export default function GulpitPage() {
     },
   ];
 
+  // Format 03: All 10 Economy Pack Spout Pouches (15 g • ₹10)
+  const economy15g: FlavourItem[] = [
+    {
+      id: "econ-coconut-chilli",
+      name: "Coconut Chilli Chutney",
+      tag: "ECONOMY PACK • ₹10",
+      packSize: "15 g • ₹10",
+      category: "savoury",
+      desc: "Pocket-friendly 15 g spout pouch of grated coconut, green chilli and curry leaf.",
+      image: "/brands/gulpit/economy_15g/coconut_chilli_15g.png",
+      ingredients: "Fresh Coconut, Green Chilli, Curry Leaf, Pure Rice Bran Oil",
+      pairings: "Dosa, idli, wraps, savoury rolls and dipping platters",
+      accent: "#00BFFF",
+    },
+    {
+      id: "econ-smoky-tomato",
+      name: "Smoky Tomato Relish",
+      tag: "ECONOMY PACK • ₹10",
+      packSize: "15 g • ₹10",
+      category: "savoury",
+      desc: "15 g spout pouch of rich tomatoes, shallots and smoked paprika.",
+      image: "/brands/gulpit/economy_15g/smoky_tomato_15g.png",
+      ingredients: "Vine Tomatoes, Shallots, Smoked Paprika, Crushed Herbs",
+      pairings: "Burgers, toasties, grilled sandwiches and barbecue skewers",
+      accent: "#ef4444",
+    },
+    {
+      id: "econ-miso-garlic",
+      name: "Miso Ginger Garlic",
+      tag: "ECONOMY PACK • ₹10",
+      packSize: "15 g • ₹10",
+      category: "savoury",
+      desc: "15 g spout pouch of bold umami ginger, garlic, curry leaf and miso.",
+      image: "/brands/gulpit/economy_15g/miso_ginger_garlic_15g.png",
+      ingredients: "Ginger, Garlic, Curry Leaf, Fermented Miso, Pure Rice Bran Oil",
+      pairings: "Noodles, rice bowls, stir-fries and dim sums",
+      accent: "#eab308",
+    },
+    {
+      id: "econ-mint-thulasi",
+      name: "Mint & Thulasi Chutney",
+      tag: "ECONOMY PACK • ₹10",
+      packSize: "15 g • ₹10",
+      category: "savoury",
+      desc: "15 g spout pouch of fresh mint, coriander and sacred thulasi.",
+      image: "/brands/gulpit/economy_15g/mint_thulasi_15g.png",
+      ingredients: "Fresh Mint, Coriander, Sacred Thulasi, Pure Rice Bran Oil",
+      pairings: "Samosas, tiffin rolls, parathas and on-the-go snacks",
+      accent: "#22c55e",
+    },
+    {
+      id: "econ-gochujang-onion",
+      name: "Gochujang Onion",
+      tag: "ECONOMY PACK • ₹10",
+      packSize: "15 g • ₹10",
+      category: "savoury",
+      desc: "15 g spout pouch of spicy Korean-inspired roasted onion spread.",
+      image: "/brands/gulpit/economy_15g/gochujang_onion_15g.png",
+      ingredients: "Roasted Onion, Bird's Eye Chilli, Fermented Gochujang, Pure Rice Bran Oil",
+      pairings: "Bibimbap, bowls, grilled sandwiches and wraps",
+      accent: "#f97316",
+    },
+    {
+      id: "econ-schezwan-mango",
+      name: "Schezwan Mango",
+      tag: "ECONOMY PACK • ₹10",
+      packSize: "15 g • ₹10",
+      category: "fruit",
+      desc: "15 g spout pouch of sweet Alphonso mango with fiery chilli, garlic and ginger.",
+      image: "/brands/gulpit/economy_15g/schezwan_mango_15g.png",
+      ingredients: "Alphonso Mango, Red Chilli, Garlic, Fresh Ginger",
+      pairings: "Spring rolls, Snackys chips, momos and crispy wraps",
+      accent: "#fb923c",
+    },
+    {
+      id: "econ-pina-colada",
+      name: "Tropical Pina Colada",
+      tag: "ECONOMY PACK • ₹10",
+      packSize: "15 g • ₹10",
+      category: "fruit",
+      desc: "15 g spout pouch of sun-ripened pineapple, coconut and coconut blossom.",
+      image: "/brands/gulpit/economy_15g/tropical_pina_colada_15g.png",
+      ingredients: "Queen Pineapple, Coconut Pulp, Coconut Blossom Nectar",
+      pairings: "Toast, travel pancakes, croissants and fruit bowls",
+      accent: "#facc15",
+    },
+    {
+      id: "econ-tender-coconut-chilli",
+      name: "Tender Coconut Chilli",
+      tag: "ECONOMY PACK • ₹10",
+      packSize: "15 g • ₹10",
+      category: "fruit",
+      desc: "15 g spout pouch of creamy tender coconut with red chilli warmth.",
+      image: "/brands/gulpit/economy_15g/tender_coconut_chilli_15g.png",
+      ingredients: "Tender Coconut Pulp, Red Chilli, Natural Sea Salt",
+      pairings: "Artisan crackers, sandwiches, cheese boards and wraps",
+      accent: "#38bdf8",
+    },
+    {
+      id: "econ-tandoori-jackfruit",
+      name: "Tandoori BBQ Jackfruit",
+      tag: "ECONOMY PACK • ₹10",
+      packSize: "15 g • ₹10",
+      category: "fruit",
+      desc: "15 g spout pouch of smoky tandoori spices with tender jackfruit.",
+      image: "/brands/gulpit/economy_15g/tandoori_jackfruit_15g.png",
+      ingredients: "Jackfruit, Tandoori Spices, Smoked Paprika, Pure Rice Bran Oil",
+      pairings: "Sliders, flatbreads, wraps and grilled picnic bites",
+      accent: "#f87171",
+    },
+    {
+      id: "econ-gochujang-banana",
+      name: "Korean-Style Gochujang Banana",
+      tag: "ECONOMY PACK • ₹10",
+      packSize: "15 g • ₹10",
+      category: "fruit",
+      desc: "15 g spout pouch of sweet banana with fermented Korean gochujang.",
+      image: "/brands/gulpit/economy_15g/gochujang_banana_15g.png",
+      ingredients: "Ripe Banana, Fermented Gochujang, Garlic, Sesame",
+      pairings: "Savoury waffles, toasties, grain bowls and dipping snacks",
+      accent: "#e11d48",
+    },
+  ];
+
+  // Format 04: All 10 HORECA Pack Sachets (9 g)
+  const horeca9g: FlavourItem[] = [
+    {
+      id: "horeca-coconut-chilli",
+      name: "Coconut Chilli Chutney",
+      tag: "HORECA PACK",
+      packSize: "9 g Sachet",
+      category: "savoury",
+      desc: "Single-serve 9 g HORECA sachet of grated coconut, green chilli and curry leaf.",
+      image: "/brands/gulpit/horeca_9g/coconut_chilli_9g.png",
+      ingredients: "Fresh Coconut, Green Chilli, Curry Leaf, Pure Rice Bran Oil",
+      pairings: "Hotels, restaurants, catering, airlines and QSR trays",
+      accent: "#00BFFF",
+    },
+    {
+      id: "horeca-smoky-tomato",
+      name: "Smoky Tomato Relish",
+      tag: "HORECA PACK",
+      packSize: "9 g Sachet",
+      category: "savoury",
+      desc: "Single-serve 9 g HORECA sachet of rich tomatoes, shallots and smoked paprika.",
+      image: "/brands/gulpit/horeca_9g/smoky_tomato_9g.png",
+      ingredients: "Vine Tomatoes, Shallots, Smoked Paprika, Crushed Herbs",
+      pairings: "Burgers, fries, QSR combos and room service platters",
+      accent: "#ef4444",
+    },
+    {
+      id: "horeca-miso-garlic",
+      name: "Miso Ginger Garlic",
+      tag: "HORECA PACK",
+      packSize: "9 g Sachet",
+      category: "savoury",
+      desc: "Single-serve 9 g HORECA sachet of umami ginger, garlic and fermented miso.",
+      image: "/brands/gulpit/horeca_9g/miso_ginger_garlic_9g.png",
+      ingredients: "Ginger, Garlic, Curry Leaf, Fermented Miso, Pure Rice Bran Oil",
+      pairings: "Asian QSRs, cloud kitchens, noodle boxes and dim sums",
+      accent: "#eab308",
+    },
+    {
+      id: "horeca-mint-thulasi",
+      name: "Mint & Thulasi Chutney",
+      tag: "HORECA PACK",
+      packSize: "9 g Sachet",
+      category: "savoury",
+      desc: "Single-serve 9 g HORECA sachet of fresh mint, coriander and sacred thulasi.",
+      image: "/brands/gulpit/horeca_9g/mint_thulasi_9g.png",
+      ingredients: "Fresh Mint, Coriander, Sacred Thulasi, Pure Rice Bran Oil",
+      pairings: "Catering, railway/airline meals, tiffins and snack boxes",
+      accent: "#22c55e",
+    },
+    {
+      id: "horeca-gochujang-onion",
+      name: "Gochujang Onion",
+      tag: "HORECA PACK",
+      packSize: "9 g Sachet",
+      category: "savoury",
+      desc: "Single-serve 9 g HORECA sachet of spicy Korean-inspired roasted onion.",
+      image: "/brands/gulpit/horeca_9g/gochujang_onion_9g.png",
+      ingredients: "Roasted Onion, Bird's Eye Chilli, Fermented Gochujang, Pure Rice Bran Oil",
+      pairings: "QSR wraps, sandwiches, bowls and takeaway boxes",
+      accent: "#f97316",
+    },
+    {
+      id: "horeca-schezwan-mango",
+      name: "Schezwan Mango",
+      tag: "HORECA PACK",
+      packSize: "9 g Sachet",
+      category: "fruit",
+      desc: "Single-serve 9 g HORECA sachet of sweet mango with fiery garlic and ginger.",
+      image: "/brands/gulpit/horeca_9g/schezwan_mango_9g.png",
+      ingredients: "Alphonso Mango, Red Chilli, Garlic, Fresh Ginger",
+      pairings: "Appetizer platters, momos, spring rolls and takeaway combos",
+      accent: "#fb923c",
+    },
+    {
+      id: "horeca-pina-colada",
+      name: "Tropical Pina Colada",
+      tag: "HORECA PACK",
+      packSize: "9 g Sachet",
+      category: "fruit",
+      desc: "Single-serve 9 g HORECA sachet of sun-ripened pineapple and coconut.",
+      image: "/brands/gulpit/horeca_9g/tropical_pina_colada_9g.png",
+      ingredients: "Queen Pineapple, Coconut Pulp, Coconut Blossom Nectar",
+      pairings: "Hotel breakfast buffets, airline trays and bakery boxes",
+      accent: "#facc15",
+    },
+    {
+      id: "horeca-tender-coconut-chilli",
+      name: "Tender Coconut Chilli",
+      tag: "HORECA PACK",
+      packSize: "9 g Sachet",
+      category: "fruit",
+      desc: "Single-serve 9 g HORECA sachet of creamy coconut with mild chilli warmth.",
+      image: "/brands/gulpit/horeca_9g/tender_coconut_chilli_9g.png",
+      ingredients: "Tender Coconut Pulp, Red Chilli, Natural Sea Salt",
+      pairings: "Hospitality platters, sandwiches and gourmet snack boxes",
+      accent: "#38bdf8",
+    },
+    {
+      id: "horeca-tandoori-jackfruit",
+      name: "Tandoori BBQ Jackfruit",
+      tag: "HORECA PACK",
+      packSize: "9 g Sachet",
+      category: "fruit",
+      desc: "Single-serve 9 g HORECA sachet of smoky tandoori spices and jackfruit.",
+      image: "/brands/gulpit/horeca_9g/tandoori_jackfruit_9g.png",
+      ingredients: "Jackfruit, Tandoori Spices, Smoked Paprika, Pure Rice Bran Oil",
+      pairings: "QSR burgers, wraps, skewers and catering trays",
+      accent: "#f87171",
+    },
+    {
+      id: "horeca-gochujang-banana",
+      name: "Korean-Style Gochujang Banana",
+      tag: "HORECA PACK",
+      packSize: "9 g Sachet",
+      category: "fruit",
+      desc: "Single-serve 9 g HORECA sachet of sweet banana with fermented gochujang.",
+      image: "/brands/gulpit/horeca_9g/gochujang_banana_9g.png",
+      ingredients: "Ripe Banana, Fermented Gochujang, Garlic, Sesame",
+      pairings: "Cafés, waffles, takeaway bowls and dipping combos",
+      accent: "#e11d48",
+    },
+  ];
+
   return (
     <div
       className="relative min-h-screen bg-black text-white selection:bg-cyan-500/30 selection:text-white select-none overflow-x-hidden"
@@ -743,6 +991,200 @@ export default function GulpitPage() {
                 >
                   <span>{t.gulpit.viewDetails}</span>
                   <ArrowRight className="w-3 h-3 text-amber-400" />
+                </button>
+              </div>
+            ))}
+          </div>
+        </section>
+
+        {/* ========================================================================= */}
+        {/* SECTION 3C: FORMAT 03 — ECONOMY PACK (15 g SPOUT POUCH • ₹10)            */}
+        {/* ========================================================================= */}
+        <section
+          id="economy-pack"
+          className="pt-20 sm:pt-28 mb-28 sm:mb-36 border-t border-white/15 scroll-mt-24"
+        >
+          <div className="flex flex-wrap items-center justify-between gap-4 mb-8">
+            <div className="inline-flex items-center gap-2.5 px-4 py-1.5 rounded-full border border-emerald-400/50 bg-emerald-400/10 shadow-[0_0_20px_rgba(52,211,153,0.18)]">
+              <span className="w-2 h-2 rounded-full bg-emerald-400 shadow-[0_0_8px_#34d399]" />
+              <span
+                className="text-[11px] sm:text-xs font-mono tracking-[0.22em] text-emerald-300 uppercase font-semibold"
+                style={{ fontFamily: "'Montserrat', sans-serif" }}
+              >
+                FORMAT 03 • ECONOMY PACK (15 g • ₹10)
+              </span>
+            </div>
+          </div>
+
+          <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12 sm:mb-16">
+            <div>
+              <div className="flex items-center gap-2 mb-2">
+                <span className="w-2 h-2 rounded-full bg-emerald-400 shadow-[0_0_8px_#34d399]" />
+                <span
+                  className="text-xs font-semibold tracking-[0.28em] text-emerald-300/90 uppercase"
+                  style={{ fontFamily: "'Montserrat', sans-serif" }}
+                >
+                  EVERYDAY VALUE SPOUT POUCH
+                </span>
+              </div>
+
+              <h2
+                className="text-3xl sm:text-4xl lg:text-5xl font-bold text-white tracking-tight"
+                style={{ fontFamily: "'Montserrat', sans-serif" }}
+              >
+                15 g Economy Pack.
+              </h2>
+            </div>
+
+            <p className="text-sm sm:text-base text-neutral-300 font-light max-w-md leading-relaxed">
+              Resealable 15 g spout pouches at ₹10 — zero added sugar, zero preservatives, crafted for everyday snacking and retail convenience.
+            </p>
+          </div>
+
+          <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-6 sm:gap-8 lg:gap-6 xl:gap-8">
+            {economy15g.map((item) => (
+              <div
+                key={item.id}
+                className="flex flex-col items-center text-center group cursor-pointer"
+                onClick={() => setSelectedFlavour(item)}
+              >
+                <div className="relative w-full aspect-[9/16] max-h-[260px] flex items-center justify-center mb-4">
+                  <div
+                    className="absolute bottom-2 w-2/3 h-7 rounded-full blur-xl opacity-20 group-hover:opacity-45 transition-opacity"
+                    style={{ backgroundColor: item.accent }}
+                  />
+                  <div className="relative w-full h-full">
+                    <Image
+                      src={item.image}
+                      alt={`${item.name} — 15g Economy Pack`}
+                      fill
+                      sizes="(max-width: 640px) 45vw, (max-width: 1024px) 30vw, 18vw"
+                      className="object-contain object-bottom drop-shadow-[0_14px_28px_rgba(0,0,0,0.95)] group-hover:scale-105 transition-transform duration-500"
+                    />
+                  </div>
+                </div>
+
+                <span className="px-2.5 py-0.5 rounded-full border border-emerald-400/40 bg-emerald-400/10 text-[10px] font-mono tracking-wider text-emerald-300 uppercase mb-2">
+                  {item.packSize}
+                </span>
+
+                <h3
+                  className="text-sm sm:text-base font-semibold text-white tracking-tight mb-1.5 group-hover:text-emerald-300 transition-colors"
+                  style={{ fontFamily: "'Montserrat', sans-serif" }}
+                >
+                  {item.name}
+                </h3>
+
+                <p className="text-xs text-neutral-400 font-light leading-relaxed mb-4 line-clamp-2 px-1">
+                  {item.desc}
+                </p>
+
+                <button
+                  onClick={(e) => {
+                    e.stopPropagation();
+                    setSelectedFlavour(item);
+                  }}
+                  className="inline-flex items-center gap-1.5 px-4 py-1.5 rounded-full border border-white/20 hover:border-emerald-400 bg-black/40 hover:bg-emerald-400/10 text-[11px] sm:text-xs text-neutral-300 hover:text-white font-light tracking-wide transition-all duration-300 mt-auto"
+                >
+                  <span>{t.gulpit.viewDetails}</span>
+                  <ArrowRight className="w-3 h-3 text-emerald-400" />
+                </button>
+              </div>
+            ))}
+          </div>
+        </section>
+
+        {/* ========================================================================= */}
+        {/* SECTION 3D: FORMAT 04 — HORECA PACK (9 g SINGLE-SERVE SACHET)             */}
+        {/* ========================================================================= */}
+        <section
+          id="horeca-pack"
+          className="pt-20 sm:pt-28 mb-28 sm:mb-36 border-t border-white/15 scroll-mt-24"
+        >
+          <div className="flex flex-wrap items-center justify-between gap-4 mb-8">
+            <div className="inline-flex items-center gap-2.5 px-4 py-1.5 rounded-full border border-purple-400/50 bg-purple-400/10 shadow-[0_0_20px_rgba(192,132,252,0.18)]">
+              <span className="w-2 h-2 rounded-full bg-purple-400 shadow-[0_0_8px_#c084fc]" />
+              <span
+                className="text-[11px] sm:text-xs font-mono tracking-[0.22em] text-purple-300 uppercase font-semibold"
+                style={{ fontFamily: "'Montserrat', sans-serif" }}
+              >
+                FORMAT 04 • HORECA PACK (9 g SACHET)
+              </span>
+            </div>
+          </div>
+
+          <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12 sm:mb-16">
+            <div>
+              <div className="flex items-center gap-2 mb-2">
+                <span className="w-2 h-2 rounded-full bg-purple-400 shadow-[0_0_8px_#c084fc]" />
+                <span
+                  className="text-xs font-semibold tracking-[0.28em] text-purple-300/90 uppercase"
+                  style={{ fontFamily: "'Montserrat', sans-serif" }}
+                >
+                  HOTELS • RESTAURANTS • CATERING
+                </span>
+              </div>
+
+              <h2
+                className="text-3xl sm:text-4xl lg:text-5xl font-bold text-white tracking-tight"
+                style={{ fontFamily: "'Montserrat', sans-serif" }}
+              >
+                9 g HORECA Sachets.
+              </h2>
+            </div>
+
+            <p className="text-sm sm:text-base text-neutral-300 font-light max-w-md leading-relaxed">
+              Hygienic 9 g single-serve sachets engineered for hotels, restaurants, cloud kitchens, airlines, and catering service.
+            </p>
+          </div>
+
+          <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-6 sm:gap-8 lg:gap-6 xl:gap-8">
+            {horeca9g.map((item) => (
+              <div
+                key={item.id}
+                className="flex flex-col items-center text-center group cursor-pointer"
+                onClick={() => setSelectedFlavour(item)}
+              >
+                <div className="relative w-full aspect-[9/16] max-h-[240px] flex items-center justify-center mb-4">
+                  <div
+                    className="absolute bottom-2 w-2/3 h-7 rounded-full blur-xl opacity-20 group-hover:opacity-45 transition-opacity"
+                    style={{ backgroundColor: item.accent }}
+                  />
+                  <div className="relative w-full h-full">
+                    <Image
+                      src={item.image}
+                      alt={`${item.name} — 9g HORECA Sachet`}
+                      fill
+                      sizes="(max-width: 640px) 45vw, (max-width: 1024px) 30vw, 18vw"
+                      className="object-contain object-bottom drop-shadow-[0_14px_28px_rgba(0,0,0,0.95)] group-hover:scale-105 transition-transform duration-500"
+                    />
+                  </div>
+                </div>
+
+                <span className="px-2.5 py-0.5 rounded-full border border-purple-400/40 bg-purple-400/10 text-[10px] font-mono tracking-wider text-purple-300 uppercase mb-2">
+                  {item.packSize}
+                </span>
+
+                <h3
+                  className="text-sm sm:text-base font-semibold text-white tracking-tight mb-1.5 group-hover:text-purple-300 transition-colors"
+                  style={{ fontFamily: "'Montserrat', sans-serif" }}
+                >
+                  {item.name}
+                </h3>
+
+                <p className="text-xs text-neutral-400 font-light leading-relaxed mb-4 line-clamp-2 px-1">
+                  {item.desc}
+                </p>
+
+                <button
+                  onClick={(e) => {
+                    e.stopPropagation();
+                    setSelectedFlavour(item);
+                  }}
+                  className="inline-flex items-center gap-1.5 px-4 py-1.5 rounded-full border border-white/20 hover:border-purple-400 bg-black/40 hover:bg-purple-400/10 text-[11px] sm:text-xs text-neutral-300 hover:text-white font-light tracking-wide transition-all duration-300 mt-auto"
+                >
+                  <span>{t.gulpit.viewDetails}</span>
+                  <ArrowRight className="w-3 h-3 text-purple-400" />
                 </button>
               </div>
             ))}

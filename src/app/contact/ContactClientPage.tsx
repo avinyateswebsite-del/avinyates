@@ -13,6 +13,9 @@ import {
   CheckCircle2,
   AlertCircle,
   MessageCircle,
+  FileText,
+  Download,
+  ExternalLink,
 } from "lucide-react";
 
 export default function ContactClientPage() {
@@ -203,6 +206,48 @@ export default function ContactClientPage() {
                       </p>
                     </div>
                   </div>
+                </div>
+              </div>
+
+              {/* Product Brochure Card */}
+              <div className="p-6 sm:p-8 rounded-2xl bg-neutral-900/60 border border-white/10 backdrop-blur-xl shadow-2xl relative overflow-hidden">
+                <div className="absolute top-0 left-0 right-0 h-[2px] bg-gradient-to-r from-transparent via-[#00BFFF]/60 to-transparent" />
+
+                <div className="flex items-start gap-3.5 mb-4">
+                  <div className="w-10 h-10 rounded-xl bg-[#00BFFF]/10 border border-[#00BFFF]/30 flex items-center justify-center shrink-0 text-[#00BFFF]">
+                    <FileText className="w-5 h-5" />
+                  </div>
+                  <div>
+                    <h3
+                      className="text-lg sm:text-xl font-light text-white tracking-wide"
+                      style={{ fontFamily: "'Montserrat', sans-serif" }}
+                    >
+                      Product Brochure
+                    </h3>
+                    <p className="text-xs text-neutral-400 font-light mt-0.5">
+                      Gulpit &amp; Snackys Global FMCG Collection (21 Pages)
+                    </p>
+                  </div>
+                </div>
+
+                <div className="flex flex-col sm:flex-row gap-2.5 pt-2">
+                  <a
+                    href="/brochure/Avinyates_Product_Brochure.pdf"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex items-center justify-center gap-2 flex-1 px-4 py-2.5 rounded-xl bg-[#00BFFF]/15 hover:bg-[#00BFFF]/25 border border-[#00BFFF]/40 text-white text-xs sm:text-sm font-medium transition-all cursor-pointer"
+                  >
+                    <ExternalLink className="w-4 h-4 text-[#00BFFF]" />
+                    <span>View Brochure</span>
+                  </a>
+                  <a
+                    href="/brochure/Avinyates_Product_Brochure.pdf"
+                    download="Avinyates_Product_Brochure.pdf"
+                    className="inline-flex items-center justify-center gap-2 flex-1 px-4 py-2.5 rounded-xl bg-white/5 hover:bg-white/10 border border-white/15 text-neutral-200 hover:text-white text-xs sm:text-sm font-light transition-all cursor-pointer"
+                  >
+                    <Download className="w-4 h-4 text-[#00BFFF]" />
+                    <span>Download PDF</span>
+                  </a>
                 </div>
               </div>
             </div>

@@ -104,6 +104,70 @@ export default function SnackysPage() {
     },
   ];
 
+  // Format 02: Economy Pack (₹10 Vacuum Cooked Pouches)
+  const economyPouches: SnackyItem[] = [
+    {
+      id: "sweet-potato-econ",
+      name: "Sweet Potato Chips",
+      seasoning: "Himalayan Pink Salt",
+      tag: "ECONOMY PACK • ₹10",
+      desc: "Pocket-sized ₹10 vacuum-cooked sweet potato chips with Himalayan pink salt.",
+      image: "/brands/snackys/economy_pouches/sweet_potato_econ.png",
+      ingredients: "Farm-Fresh Sweet Potatoes, Pure Rice Bran Oil, Himalayan Pink Salt",
+      pairings: "On-the-go snacking, tiffins and evening tea",
+      accent: "#ea580c",
+      netVol: "₹10 Pack",
+    },
+    {
+      id: "taro-econ",
+      name: "Taro Chips",
+      seasoning: "Pudina & Lime",
+      tag: "ECONOMY PACK • ₹10",
+      desc: "Pocket-sized ₹10 vacuum-cooked taro chips with cooling mint and zesty lime.",
+      image: "/brands/snackys/economy_pouches/taro_econ.png",
+      ingredients: "Organic Taro Root, Natural Mint, Fresh Lime, Sea Salt",
+      pairings: "Travel, lunchboxes and light afternoon crunch",
+      accent: "#0284c7",
+      netVol: "₹10 Pack",
+    },
+    {
+      id: "pineapple-econ",
+      name: "Pineapple Chips",
+      seasoning: "Tangy & Sweet",
+      tag: "ECONOMY PACK • ₹10",
+      desc: "Pocket-sized ₹10 vacuum-cooked tropical pineapple chips.",
+      image: "/brands/snackys/economy_pouches/pineapple_econ.png",
+      ingredients: "Queen Pineapple Slices, Natural Fruit Sugars, Mild Citrus",
+      pairings: "Quick fruit energy, school tiffins and Gulpit dips",
+      accent: "#eab308",
+      netVol: "₹10 Pack",
+    },
+    {
+      id: "banana-econ",
+      name: "Banana Chips",
+      seasoning: "Sea Salt",
+      tag: "ECONOMY PACK • ₹10",
+      desc: "Pocket-sized ₹10 vacuum-cooked heritage Kerala banana chips.",
+      image: "/brands/snackys/economy_pouches/banana_econ.png",
+      ingredients: "Nendran Kerala Banana, Pure Rice Bran Oil, Sea Salt",
+      pairings: "Chai time, travel and everyday crunch",
+      accent: "#d97706",
+      netVol: "₹10 Pack",
+    },
+    {
+      id: "jackfruit-econ",
+      name: "Jackfruit Chips",
+      seasoning: "Desi Masala",
+      tag: "ECONOMY PACK • ₹10",
+      desc: "Pocket-sized ₹10 vacuum-cooked tender jackfruit crisps in desi masala.",
+      image: "/brands/snackys/economy_pouches/jackfruit_econ.png",
+      ingredients: "Raw Jackfruit Pods, Roasted Cumin, Kashmiri Chilli, Spices",
+      pairings: "Evening beverages and Gulpit chutney dips",
+      accent: "#16a34a",
+      netVol: "₹10 Pack",
+    },
+  ];
+
   return (
     <div
       className="relative min-h-screen bg-black text-white selection:bg-cyan-500/30 selection:text-white select-none overflow-x-hidden"
@@ -428,6 +492,107 @@ export default function SnackysPage() {
                 >
                   <span>{t.snackys.viewDetails}</span>
                   <ArrowRight className="w-3 h-3 text-[#00BFFF]" />
+                </button>
+              </div>
+            ))}
+          </div>
+        </section>
+
+        {/* ========================================================================= */}
+        {/* SECTION 3B: FORMAT 02 — ECONOMY PACK (₹10 VACUUM COOKED POUCHES)          */}
+        {/* ========================================================================= */}
+        <section id="economy-pack" className="pt-20 sm:pt-28 mb-28 sm:mb-36 border-t border-white/15 scroll-mt-24">
+          <div className="flex flex-wrap items-center justify-between gap-4 mb-8">
+            <div className="inline-flex items-center gap-2.5 px-4 py-1.5 rounded-full border border-emerald-400/50 bg-emerald-400/10 shadow-[0_0_20px_rgba(52,211,153,0.18)]">
+              <span className="w-2 h-2 rounded-full bg-emerald-400 shadow-[0_0_8px_#34d399]" />
+              <span
+                className="text-[11px] sm:text-xs font-mono tracking-[0.22em] text-emerald-300 uppercase font-semibold"
+                style={{ fontFamily: "'Montserrat', sans-serif" }}
+              >
+                FORMAT 02 • ECONOMY PACK (₹10)
+              </span>
+            </div>
+          </div>
+
+          <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12 sm:mb-16">
+            <div>
+              <div className="flex items-center gap-2 mb-2">
+                <span className="w-2 h-2 rounded-full bg-emerald-400 shadow-[0_0_8px_#34d399]" />
+                <span
+                  className="text-xs font-semibold tracking-[0.28em] text-emerald-300/90 uppercase"
+                  style={{ fontFamily: "'Montserrat', sans-serif" }}
+                >
+                  EVERYDAY VALUE POUCHES
+                </span>
+              </div>
+
+              <h2
+                className="text-3xl sm:text-4xl lg:text-5xl font-bold text-white tracking-tight"
+                style={{ fontFamily: "'Montserrat', sans-serif" }}
+              >
+                ₹10 Economy Pack.
+              </h2>
+            </div>
+
+            <p className="text-sm sm:text-base text-neutral-300 font-light max-w-md leading-relaxed">
+              The same vacuum-cooked crunch in pure rice bran oil — now in convenient ₹10 single-serve pouches for everyday snacking.
+            </p>
+          </div>
+
+          <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-6 sm:gap-8 lg:gap-6 xl:gap-8">
+            {economyPouches.map((item) => (
+              <div
+                key={item.id}
+                className="flex flex-col items-center text-center group cursor-pointer"
+                onClick={() => setSelectedChip(item)}
+              >
+                <div className="relative w-full aspect-[4/5] max-h-[260px] flex items-center justify-center mb-4">
+                  <div
+                    className="absolute bottom-2 w-2/3 h-7 rounded-full blur-xl opacity-20 group-hover:opacity-45 transition-opacity"
+                    style={{ backgroundColor: item.accent }}
+                  />
+                  <div className="relative w-full h-full">
+                    <Image
+                      src={item.image}
+                      alt={`${item.name} — ₹10 Economy Pack`}
+                      fill
+                      sizes="(max-width: 640px) 45vw, (max-width: 1024px) 30vw, 18vw"
+                      className="object-contain object-bottom drop-shadow-[0_14px_28px_rgba(0,0,0,0.95)] group-hover:scale-105 transition-transform duration-500"
+                    />
+                  </div>
+                </div>
+
+                <span className="px-2.5 py-0.5 rounded-full border border-emerald-400/40 bg-emerald-400/10 text-[10px] font-mono tracking-wider text-emerald-300 uppercase mb-2">
+                  {item.netVol}
+                </span>
+
+                <h3
+                  className="text-sm sm:text-base font-semibold text-white tracking-tight mb-1.5 group-hover:text-emerald-300 transition-colors"
+                  style={{ fontFamily: "'Montserrat', sans-serif" }}
+                >
+                  {item.name}
+                </h3>
+
+                <span
+                  className="text-[11px] font-mono tracking-wider uppercase mb-2 block"
+                  style={{ color: item.accent }}
+                >
+                  {item.seasoning}
+                </span>
+
+                <p className="text-xs text-neutral-400 font-light leading-relaxed mb-4 line-clamp-2 px-1">
+                  {item.desc}
+                </p>
+
+                <button
+                  onClick={(e) => {
+                    e.stopPropagation();
+                    setSelectedChip(item);
+                  }}
+                  className="inline-flex items-center gap-1.5 px-4 py-1.5 rounded-full border border-white/20 hover:border-emerald-400 bg-black/40 hover:bg-emerald-400/10 text-[11px] sm:text-xs text-neutral-300 hover:text-white font-light tracking-wide transition-all duration-300 mt-auto"
+                >
+                  <span>{t.snackys.viewDetails}</span>
+                  <ArrowRight className="w-3 h-3 text-emerald-400" />
                 </button>
               </div>
             ))}
